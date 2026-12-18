@@ -11,7 +11,7 @@ import yaml, markdown
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "site"
 NOINDEX = os.environ.get("NOINDEX", "1") != "0"
-BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai.com").rstrip("/")
+BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai-git.pages.dev" if NOINDEX else "https://deinmaklerindubai.com").rstrip("/")  # test address until launch, so link previews work
 CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
 NEWSLETTER = os.environ.get("NEWSLETTER_FORM", "").strip() or ((ROOT / "newsletter_form.txt").read_text().strip() if (ROOT / "newsletter_form.txt").exists() else "")
 TS_KEY = (ROOT / "turnstile_sitekey.txt").read_text().strip() if (ROOT / "turnstile_sitekey.txt").exists() else ""
@@ -142,7 +142,7 @@ def page(title, desc, path, body):
            f'<span class="dd"><a href="/fuer/">Für wen? ▾</a><span class="ddm">{fuer}</span></span><a href="/ueber-uns/">Über uns</a>')
     hre = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{path}">' for l in ("de-DE", "de-AT", "de-CH", "de"))
     return f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}">{hre}
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Dein Makler in Dubai"><meta name="twitter:card" content="summary_large_image">{hre}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:locale" content="de_DE">
 <link rel="stylesheet" href="/assets/site.css?v=1"></head><body>
 {'<div class="dev">VORSCHAU · noch nicht öffentlich</div>' if NOINDEX else ''}
@@ -181,6 +181,8 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    if (ROOT / "share.jpg").exists():
+        shutil.copy(ROOT / "share.jpg", OUT / "share.jpg")  # default link-preview picture (og:image)
     if (ROOT / "covers").exists():
         shutil.copytree(ROOT / "covers", OUT / "covers")
     (OUT / "favicon.svg").write_text(mark(100).replace('aria-hidden="true" ', 'xmlns="http://www.w3.org/2000/svg" '))
