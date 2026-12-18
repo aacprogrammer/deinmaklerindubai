@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for maklerindubai.com (Makler in Dubai; ihrmaklerindubai.com redirects here), German, "Sie" form.
+"""Static site generator for ihrmaklerindubai.com (Ihr Makler in Dubai; maklerindubai.com redirects here), German, "Sie" form.
 
 Same style and template family as The Dubai Agent (Daniel, 18 Dec 2026), own logo (C2 "Skyline-M").
 Usage: python3 build.py  (reads src/, writes site/). Env: NOINDEX=1 (default), BASE_URL, CONTACT_EMAIL (set by Daniel).
@@ -11,11 +11,11 @@ import yaml, markdown
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "site"
 NOINDEX = os.environ.get("NOINDEX", "1") != "0"
-BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai-git.pages.dev" if NOINDEX else "https://maklerindubai.com").rstrip("/")  # test address until launch, so link previews work
+BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai-git.pages.dev" if NOINDEX else "https://ihrmaklerindubai.com").rstrip("/")  # test address until launch, so link previews work
 CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
 NEWSLETTER = os.environ.get("NEWSLETTER_FORM", "").strip() or ((ROOT / "newsletter_form.txt").read_text().strip() if (ROOT / "newsletter_form.txt").exists() else "")
 TS_KEY = (ROOT / "turnstile_sitekey.txt").read_text().strip() if (ROOT / "turnstile_sitekey.txt").exists() else ""
-BRAND = os.environ.get("BRAND", "Makler in Dubai")  # Daniel 18 Dec 2026: neutral name, domain maklerindubai.com; text in "Sie"
+BRAND = os.environ.get("BRAND", "Ihr Makler in Dubai")  # Daniel 18 Dec 2026: domain ihrmaklerindubai.com (+ maklerindubai.com redirect); text in "Sie"
 TAGLINE = "Ihr Immobilienpartner in Dubai"
 TODAY = datetime.date.today()
 E = html.escape

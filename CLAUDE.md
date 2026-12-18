@@ -1,4 +1,4 @@
-# deinmaklerindubai (brand: Makler in Dubai)
+# deinmaklerindubai (brand: Ihr Makler in Dubai)
 
 German-language site about Dubai property for buyers from Germany, Austria and Switzerland. Same concept and build approach as The Dubai Agent (thedubaiagent): one licensed agent in the agent box, articles in "Sie" form, a journey page at /reise/.
 
@@ -12,4 +12,4 @@ German-language site about Dubai property for buyers from Germany, Austria and S
 
 - Generator: `CONTACT_EMAIL=... python3 build.py` → site/. Same style family as The Dubai Agent, logo C2 Skyline-M (src/logo-mark.svg), shelf icons in icons.json. Newsletter: shared Brevo form, Deutsch pre-selected; Turnstile only once turnstile_sitekey.txt exists and the Pages project has TURNSTILE_SECRET + BREVO_FORM_URL.
 
-- Brand (Daniel, 18 Dec 2026): "Makler in Dubai", main domain maklerindubai.com, ihrmaklerindubai.com redirects to it. Text always in "Sie" (direct, no flattery). Repo and Pages project keep the old name deinmaklerindubai(-git).
+- Brand (Daniel, 18 Dec 2026): "Ihr Makler in Dubai", main domain ihrmaklerindubai.com, maklerindubai.com redirects to it. Text always in "Sie" (direct, no flattery). Repo and Pages project keep the old name deinmaklerindubai(-git).
