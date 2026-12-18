@@ -247,7 +247,7 @@ def build():
     write("/reise/", page(f"Die ganze Reise · {BRAND}", "Immobilienkauf in Dubai in 12 Schritten, für Käufer aus Deutschland, Österreich und der Schweiz.", "/reise/", jb))
     urls.append("/reise/")
 
-    home = (f'<div class="hero"><div class="wrap"><div class="kick">{TAGLINE.upper()}</div><h1>Immobilien in Dubai kaufen, aus Deutschland, Österreich oder der Schweiz.</h1>'
+    home = (f'<div class="hero"><div class="wrap"><div class="kick">{TAGLINE.upper()}</div><h1>Immobilien in Dubai kaufen, aus Deutschland, Österreich und der Schweiz.</h1>'
             '<p>Klare Antworten auf jeden Schritt, vom ersten Gespräch bis zum Jahr nach der Schlüsselübergabe. Auf Deutsch, geprüft an offiziellen Quellen und mit Stand datiert.</p>'
             '<div class="cta"><a class="btn gold" href="/reise/">Die ganze Reise ansehen</a><a class="btn alt" href="/ratgeber/">Zu den Ratgebern</a></div></div>'
             f'<div class="big">{mark(260)}</div></div>'
@@ -258,7 +258,7 @@ def build():
             + '</div><p style="margin-top:28px"><a class="btn" href="/reise/">Zur ganzen Reise →</a></p></div></section>'
             f'<section><div class="wrap"><div class="kick">DIE 11 REGALE</div><h2>Alles zum Kauf in Dubai, nach Themen</h2><div class="grid g3">{shelf_cards}</div></div></section>'
             f'<section style="padding-top:0"><div class="wrap">{agent_box()}</div></section>')
-    write("/", page(f"{BRAND} · {TAGLINE}", "Immobilien in Dubai kaufen aus Deutschland, Österreich oder der Schweiz: Ratgeber auf Deutsch, geprüft an offiziellen Quellen.", "/", home))
+    write("/", page(f"{BRAND} · {TAGLINE}", "Immobilien in Dubai kaufen aus Deutschland, Österreich und der Schweiz: Ratgeber auf Deutsch, geprüft an offiziellen Quellen.", "/", home))
 
     def prose(path, title, inner, desc=None):
         write(path, page(f"{title} · {BRAND}", desc or title, path, f'<section class="wrap prose narrow"><h1>{E(title)}</h1>{inner}</section>'))

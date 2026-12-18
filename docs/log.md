@@ -9,3 +9,4 @@
 - 2026-12-18 21:05: slogan "Klartext statt Verkaufsgespräch" (Daniel) in title, hero, footer and share picture. Local commit.
 - 2026-12-18 21:10: slogan changed to "Ihr Partner vor Ort" (Daniel 21:02). Local commit.
 - 2026-12-18 21:12: slogan back to "Klartext statt Verkaufsgespräch" (Daniel 21:03, final); landing page hero as in the screenshot Daniel approved. Local commit.
+- 2026-12-18 21:15: headline "…, Österreich und der Schweiz" (Daniel). Local commit.
