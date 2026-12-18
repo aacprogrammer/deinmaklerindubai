@@ -9,3 +9,5 @@ German-language site about Dubai property for buyers from Germany, Austria and S
 - Rules: no names of brokers, developers, banks, law firms or notaries; no yields or predictions; never block AI crawlers.
 - Before every push or merge: show Daniel a one-line summary and wait for his OK.
 - Log every change in docs/log.md.
+
+- Generator: `CONTACT_EMAIL=... [BRAND='Ihr Makler in Dubai'] python3 build.py` → site/. Same style family as The Dubai Agent, logo C2 Skyline-M (src/logo-mark.svg), shelf icons in icons.json. Newsletter: shared Brevo form, Deutsch pre-selected; Turnstile only once turnstile_sitekey.txt exists and the Pages project has TURNSTILE_SECRET + BREVO_FORM_URL.
