@@ -6,3 +6,4 @@
 - 2026-12-18 19:45: Link-Vorschau: share.jpg (Skyline-M), og/twitter, Testadresse bis zum Start. Local commit.
 - 2026-12-18 20:55: brand renamed to "Makler in Dubai" (Daniel), launch domain maklerindubai.com (+ ihrmaklerindubai.com redirect); share picture re-rendered; text stays "Sie". Local commit, not pushed.
 - 2026-12-18 21:00: brand final "Ihr Makler in Dubai" (Daniel 20:45), launch domain ihrmaklerindubai.com, maklerindubai.com redirects; share picture re-rendered. Local commit.
+- 2026-12-18 21:05: slogan "Klartext statt Verkaufsgespräch" (Daniel) in title, hero, footer and share picture. Local commit.
