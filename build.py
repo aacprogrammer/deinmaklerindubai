@@ -102,9 +102,50 @@ def agent_box():
             'Lizenzangaben folgen in Kürze.</p></div><a class="btn gold" href="/kontakt/">Frage stellen</a></aside>')
 
 
+# Euro amounts after AED (Daniel 18 Dec 2026): one dated rate for the whole site, from the ECB reference rate
+# (EUR/USD) and the UAE dirham's fixed peg to the US dollar (1 USD = 3.6725 AED, Central Bank of the UAE).
+EUR_USD = float(os.environ.get("EUR_USD", "1.0704"))
+EUR_RATE_DATE = os.environ.get("EUR_RATE_DATE", "18.12.2026")
+AED_PER_EUR = EUR_USD * 3.6725
+
+
+def _de(x, dec=0):
+    s = f"{x:,.{dec}f}"
+    return s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _eur(aed):
+    e = aed / AED_PER_EUR
+    if e >= 1_000_000:
+        return f"{_de(e / 1_000_000, 2).rstrip('0').rstrip(',')} Mio. EUR"
+    step = 1 if e < 1000 else 10 if e < 10_000 else 100 if e < 100_000 else 1000
+    return f"{_de(round(e / step) * step)} EUR"
+
+
+def add_eur(md):
+    """'AED 150' -> 'AED 150 (ca. 38 EUR)' in the text before the sources; amounts already followed by '(' stay as they are."""
+    cut = re.search(r"^#{2,3} (Quellen|Sources)", md, flags=re.M)
+    head, tail = (md[:cut.start()], md[cut.start():]) if cut else (md, "")
+    pat = re.compile(r"AED\s?(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)(\s?(?:Mio\.|Millionen|Mrd\.|Milliarden))?(?!\s?\()(?![\d.,]*\d)")
+    def rep(m):
+        v = float(m.group(1).replace(".", "").replace(",", "."))
+        mult = m.group(2) or ""
+        if "Mio" in mult or "Million" in mult: v *= 1_000_000
+        elif "Mrd" in mult or "Milliard" in mult: v *= 1_000_000_000
+        return f"{m.group(0)} (ca. {_eur(v)})"
+    return pat.sub(rep, head) + tail
+
+
+def de_date(iso):
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", str(iso or ""))
+    months = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    return f"{int(m.group(3))}. {months[int(m.group(2)) - 1]} {m.group(1)}" if m else str(iso or "")
+
+
 def render(a, arts):
     md = re.sub(r"^# .*\n", "", a["body"], count=1)
     md = re.sub(r"^(> \*\*Kurz gesagt\*\*)\s*\n(?=> ?- )", r"\1\n>\n", md, flags=re.M)
+    md = add_eur(md)
     md = re.sub(r"/ratgeber/(\d{3})-[a-z0-9-]+/?", lambda m: f"[{arts[m.group(1)]['title']}]({arts[m.group(1)]['url']})" if m.group(1) in arts else "einen Ratgeber, der in Kürze erscheint", md)
     md = re.sub(r"\{\{[a-z]+:[^}]+\}\}", "", md).replace("{{AGENT_BOX}}", "\n\n<!--BOX-->\n\n")
     md = re.sub(r"(?<![(<\"])(https?://[^\s,)]+)", r"<\1>", md)
@@ -194,7 +235,7 @@ def build():
         nxt = arts[order[i + 1]] if i + 1 < len(order) else None
         s = SHELVES[a["shelf"]]
         body = (f'<article class="wrap art"><div class="crumb"><a href="/regal/{s[0]}/">{s[1]}</a> · Ratgeber {n}</div><h1>{E(a["title"])}</h1>'
-                f'<p class="lede">{E(a.get("description", ""))}</p><div class="meta">Geprüft an offiziellen Quellen · Stand {a.get("last_checked", "")}</div>'
+                f'<p class="lede">{E(a.get("description", ""))}</p><div class="meta">Geprüft an offiziellen Quellen · Stand: {de_date(a.get("last_checked", ""))}</div>' + (f'<p class="fx">Euro-Beträge in Klammern: umgerechnet zum EZB-Referenzkurs vom {EUR_RATE_DATE} (1 EUR = {_de(EUR_USD, 4)} USD) und zur festen Bindung des Dirham an den US-Dollar (1 USD = 3,6725 AED), gerundet. Maßgeblich ist der Betrag in AED.</p>' if "AED" in a["body"] else "") + f''
                 + (f'<img class="cover" src="/covers/{n}.jpg" alt="" width="1200" height="630">' if (ROOT / "covers" / f"{n}.jpg").exists() else "")
                 + f'<div class="prose">{render(a, arts)}</div><p class="note">Allgemeine Information, keine Rechts-, Steuer- oder Anlageberatung. Regeln und Gebühren ändern sich: Prüfen Sie die offizielle Quelle, bevor Sie handeln.</p>'
                 '<nav class="pn">' + (f'<a href="{prv["url"]}">← {E(prv["title"])}</a>' if prv else "<span></span>") + (f'<a href="{nxt["url"]}">{E(nxt["title"])} →</a>' if nxt else "") + "</nav></article>")

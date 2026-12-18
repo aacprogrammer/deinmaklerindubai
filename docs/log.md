@@ -10,3 +10,4 @@
 - 2026-12-18 21:10: slogan changed to "Ihr Partner vor Ort" (Daniel 21:02). Local commit.
 - 2026-12-18 21:12: slogan back to "Klartext statt Verkaufsgespräch" (Daniel 21:03, final); landing page hero as in the screenshot Daniel approved. Local commit.
 - 2026-12-18 21:15: headline "…, Österreich und der Schweiz" (Daniel). Local commit.
+- 2026-12-18 21:25: euro amounts added automatically after every AED amount in the article text (ECB reference rate 18.12.2026, 1 EUR = 1,0704 USD, peg 1 USD = 3,6725 AED; rounded; note per article; env EUR_USD / EUR_RATE_DATE); German date format "Stand: 18. Dezember 2026". Local commit.

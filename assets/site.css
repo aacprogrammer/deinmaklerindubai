@@ -71,3 +71,4 @@ section.wrap{padding:48px 24px 56px}
 .shelfhead{display:flex;gap:20px;align-items:flex-end;margin-bottom:6px}.shicon{width:84px;height:84px;border-radius:20px;background:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}.shicon.sm{width:48px;height:48px;border-radius:12px;margin-bottom:12px}
 .stage p{margin:4px 0 0;font-size:15.5px;color:#333}.hero .big svg{opacity:.95}
 @media(max-width:600px){footer .cols{grid-template-columns:1fr}}footer a,.card h3{overflow-wrap:anywhere;hyphens:auto}
+.fx{font-size:13px;color:var(--mute,#6B7280);margin:6px 0 0}
