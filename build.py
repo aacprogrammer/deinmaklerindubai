@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static site generator for deinmaklerindubai.com (Dein Makler in Dubai), German, "Sie" form.
+"""Static site generator for maklerindubai.com (Makler in Dubai; ihrmaklerindubai.com redirects here), German, "Sie" form.
 
 Same style and template family as The Dubai Agent (Daniel, 18 Dec 2026), own logo (C2 "Skyline-M").
 Usage: python3 build.py  (reads src/, writes site/). Env: NOINDEX=1 (default), BASE_URL, CONTACT_EMAIL (set by Daniel).
@@ -11,11 +11,11 @@ import yaml, markdown
 ROOT = pathlib.Path(__file__).parent
 SRC, OUT = ROOT / "src", ROOT / "site"
 NOINDEX = os.environ.get("NOINDEX", "1") != "0"
-BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai-git.pages.dev" if NOINDEX else "https://deinmaklerindubai.com").rstrip("/")  # test address until launch, so link previews work
+BASE = os.environ.get("BASE_URL", "https://deinmaklerindubai-git.pages.dev" if NOINDEX else "https://maklerindubai.com").rstrip("/")  # test address until launch, so link previews work
 CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
 NEWSLETTER = os.environ.get("NEWSLETTER_FORM", "").strip() or ((ROOT / "newsletter_form.txt").read_text().strip() if (ROOT / "newsletter_form.txt").exists() else "")
 TS_KEY = (ROOT / "turnstile_sitekey.txt").read_text().strip() if (ROOT / "turnstile_sitekey.txt").exists() else ""
-BRAND = os.environ.get("BRAND", "Dein Makler in Dubai")  # "Dein" or "Ihr": asked to the partner
+BRAND = os.environ.get("BRAND", "Makler in Dubai")  # Daniel 18 Dec 2026: neutral name, domain maklerindubai.com; text in "Sie"
 TAGLINE = "Ihr Immobilienpartner in Dubai"
 TODAY = datetime.date.today()
 E = html.escape
@@ -142,7 +142,7 @@ def page(title, desc, path, body):
            f'<span class="dd"><a href="/fuer/">Für wen? ▾</a><span class="ddm">{fuer}</span></span><a href="/ueber-uns/">Über uns</a>')
     hre = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{path}">' for l in ("de-DE", "de-AT", "de-CH", "de"))
     return f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="Dein Makler in Dubai"><meta name="twitter:card" content="summary_large_image">{hre}
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="{BRAND}"><meta name="twitter:card" content="summary_large_image">{hre}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:locale" content="de_DE">
 <link rel="stylesheet" href="/assets/site.css?v=1"></head><body>
 {'<div class="dev">VORSCHAU · noch nicht öffentlich</div>' if NOINDEX else ''}
