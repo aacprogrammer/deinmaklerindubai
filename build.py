@@ -98,8 +98,8 @@ def load():
 
 def agent_box():
     return ('<aside class="agentbox"><div class="ph" aria-hidden="true">' + mark(64, "#1F2937") + '</div><div><div class="kick">IHR EXPERTE IN DUBAI</div>'
-            '<h3>Sprechen Sie mit unserem Immobilienexperten</h3><p>Einer unserer ausgewählten Immobilienexperten in Dubai arbeitet mit uns an diesen Ratgebern und beantwortet Ihre Fragen persönlich. '
-            'Name und Lizenzangaben folgen in Kürze.</p></div><a class="btn gold" href="/kontakt/">Frage stellen</a></aside>')
+            '<h3>Sprechen Sie mit unserem Immobilienexperten</h3><p>Daniel Kalchishkov, einer unserer ausgewählten Immobilienexperten in Dubai, arbeitet mit uns an diesen Ratgebern und beantwortet Ihre Fragen persönlich. Er spricht Deutsch. '
+            'Lizenzangaben folgen in Kürze.</p></div><a class="btn gold" href="/kontakt/">Frage stellen</a></aside>')
 
 
 def render(a, arts):
@@ -262,10 +262,10 @@ def build():
         write(path, page(f"{title} · {BRAND}", desc or title, path, f'<section class="wrap prose narrow"><h1>{E(title)}</h1>{inner}</section>'))
         urls.append(path)
     prose("/ueber-uns/", "Über uns", f'<p>{E(BRAND)} erklärt den Kauf, Besitz und die Vermietung einer Immobilie in Dubai für Leserinnen und Leser aus Deutschland, Österreich und der Schweiz: Schritt für Schritt, auf Deutsch und mit den Fragen, die nur Käufer aus DACH haben, etwa Finanzierung zu Hause, Vollmacht und Beglaubigung, Steuern und Erbe.</p>'
-          '<p>Wir arbeiten mit wenigen ausgewählten Immobilienexperten in Dubai zusammen, die den Markt aus der täglichen Praxis kennen. Einer von ihnen arbeitet mit uns an diesen Ratgebern und beantwortet Ihre Fragen persönlich. Name und Lizenzangaben folgen auf dieser Seite in Kürze.</p>'
+          '<p>Wir arbeiten mit wenigen ausgewählten Immobilienexperten in Dubai zusammen, die den Markt aus der täglichen Praxis kennen. Einer von ihnen, Daniel Kalchishkov, arbeitet mit uns an diesen Ratgebern und beantwortet Ihre Fragen persönlich. Er spricht Deutsch, Englisch und Bulgarisch. Seine Lizenzangaben folgen auf dieser Seite in Kürze.</p>'
           '<h2>So entstehen die Ratgeber</h2><p>Jeder Ratgeber beantwortet eine Frage, wird an offiziellen Quellen in Dubai und in Deutschland, Österreich und der Schweiz recherchiert und vor der Veröffentlichung in einem eigenen Schritt erneut geprüft. Jede Zahl, die sich ändern kann, trägt einen Stand. Mehr unter <a href="/so-pruefen-wir/">So prüfen wir</a>.</p>'
           '<h2>Herausgeber</h2><p>All About City Pte Ltd, Singapur. Details im <a href="/impressum/">Impressum</a>.</p>')
-    prose("/kontakt/", "Kontakt", '<p>Schreiben Sie uns, was Sie vorhaben: kaufen, vermieten oder verkaufen, wo Sie gerade leben und wann. Einer unserer ausgewählten Immobilienexperten in Dubai antwortet Ihnen persönlich.</p>'
+    prose("/kontakt/", "Kontakt", '<p>Schreiben Sie uns, was Sie vorhaben: kaufen, vermieten oder verkaufen, wo Sie gerade leben und wann. Daniel Kalchishkov, einer unserer ausgewählten Immobilienexperten in Dubai, antwortet Ihnen persönlich.</p>'
           + (f'<p><a class="btn gold" href="mailto:{E(CONTACT)}?subject=Frage%20von%20Dein%20Makler%20in%20Dubai">E-Mail an {E(CONTACT)}</a></p>' if CONTACT else '<p><b>Unsere E-Mail-Adresse folgt hier in Kürze.</b></p>')
           + '<p class="note">Dubai ist im Winter 3 Stunden, im Sommer 2 Stunden vor der mitteleuropäischen Zeit. Bitte senden Sie keine Passkopien oder Bankdaten per E-Mail. Siehe <a href="/datenschutz/">Datenschutz</a>.</p>')
     prose("/so-pruefen-wir/", "So prüfen wir", '<ol><li><b>Offizielle Quellen zuerst:</b> Dubai Land Department, Dubai Legislation Portal, die Zentralbank der VAE und für Deutschland, Österreich und die Schweiz die zuständigen Ministerien, Steuerbehörden und Notarkammern.</li>'
@@ -277,7 +277,7 @@ def build():
     prose("/impressum/", "Impressum", '<p>Angaben gemäß § 5 DDG, § 18 Abs. 2 MStV, § 5 ECG und § 25 MedienG.</p><h2>Diensteanbieter und Medieninhaber</h2>' + pub +
           '<h2>Verantwortlich für den Inhalt</h2><p>Daniel Badr, Anschrift wie oben (§ 18 Abs. 2 MStV).</p>'
           '<h2>Offenlegung gemäß § 25 MedienG</h2><p>Medieninhaber: All About City Pte Ltd. Unternehmensgegenstand: digitale Medien. Grundlegende Richtung: unabhängige Information zum Immobilienkauf in Dubai für Leserinnen und Leser aus Deutschland, Österreich und der Schweiz.</p>'
-          '<h2>Unser Immobilienexperte in Dubai</h2><p>Die Ratgeber entstehen mit einem unserer ausgewählten Immobilienexperten in Dubai. Name, Maklerbüro und Lizenzangaben folgen hier in Kürze.</p>'
+          '<h2>Unser Immobilienexperte in Dubai</h2><p>Die Ratgeber entstehen mit Daniel Kalchishkov, einem unserer ausgewählten Immobilienexperten in Dubai. Maklerbüro und Lizenzangaben folgen hier in Kürze.</p>'
           '<h2>Hinweis</h2><p>Alle Inhalte sind allgemeine Information und keine Rechts-, Steuer-, Finanz- oder Anlageberatung.</p>')
     prose("/datenschutz/", "Datenschutz", '<h2>Verantwortlicher</h2>' + pub + '<p><b>Vertreter in der EU</b> (Art. 27 DSGVO): Daniel Badr, Wien, Österreich, erreichbar über die oben genannte E-Mail-Adresse.</p>'
           '<h2>Welche Daten wir verarbeiten</h2><ul><li><b>Besuch der Website:</b> Die Seiten werden über Cloudflare ausgeliefert. Cloudflare verarbeitet technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und zu schützen; diese Protokolle werden etwa 30 Tage gespeichert. Wir setzen keine Tracking-, Analyse- oder Werbe-Cookies ein.</li>'

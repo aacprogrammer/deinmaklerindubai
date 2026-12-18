@@ -2,3 +2,4 @@
 
 - 2026-12-18: Dev placeholder page (noindex) on main; Cloudflare Pages project deinmaklerindubai-git, output folder site.
 - 2026-12-18 15:45: full German site generator (Startseite, 11 Regale, Für wen? 6 Seiten, Die ganze Reise, Über uns, Kontakt, So prüfen wir, Impressum, Datenschutz, Haftungsausschluss, Cookies, KI-Hinweis, Newsletter Deutsch vorgewählt, sitemap, llms.txt, hreflang de-DE/AT/CH); 0 Ratgeber yet, shelves show 'in Arbeit'. Brand from env BRAND (Dein/Ihr). Local only, not pushed.
+- 2026-12-18 19:25: Experte genannt: Daniel Kalchishkov; Turnstile an. Local commit, not pushed.
