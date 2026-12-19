@@ -5,7 +5,7 @@ Same style and template family as The Dubai Agent (Daniel, 18 Dec 2026), own log
 Usage: python3 build.py  (reads src/, writes site/). Env: NOINDEX=1 (default), BASE_URL, CONTACT_EMAIL (set by Daniel).
 Content: Drive Clients/deinmaklerindubai/02-content/articles (status verified) and index/articles-TNN.json (newest).
 Until written, the shelves from src/ARTICLE-PLAN.md show "in Arbeit"."""
-import os, re, json, html, shutil, pathlib, datetime
+import os, json, re, html, shutil, pathlib, datetime
 import yaml, markdown
 
 ROOT = pathlib.Path(__file__).parent
@@ -177,13 +177,15 @@ def newsletter():
 
 def page(title, desc, path, body):
     robots = "noindex,nofollow" if NOINDEX else "index,follow"
+    m = re.match(r"/ratgeber/(\d{3})-", path)
+    img = f"{BASE}/covers/{m.group(1)}.jpg" if m and (ROOT / "covers" / f"{m.group(1)}.jpg").exists() else f"{BASE}/share.jpg"
     regale = "".join(f'<a href="/regal/{s[0]}/">{s[1]}</a>' for s in SHELVES.values())
     fuer = "".join(f'<a href="/fuer/{p[0]}/">{p[1]}</a>' for p in PERSONAS)
     nav = (f'<span class="dd"><a href="/ratgeber/">Ratgeber ▾</a><span class="ddm">{regale}</span></span><a href="/reise/">Die ganze Reise</a>'
            f'<span class="dd"><a href="/fuer/">Für wen? ▾</a><span class="ddm">{fuer}</span></span><a href="/ueber-uns/">Über uns</a>')
     hre = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{path}">' for l in ("de-DE", "de-AT", "de-CH", "de"))
     return f"""<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{BASE}/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="{BRAND}"><meta name="twitter:card" content="summary_large_image">{hre}
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{path}"><meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="{BRAND}"><meta name="twitter:card" content="summary_large_image">{hre}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:locale" content="de_DE">
 <link rel="stylesheet" href="/assets/site.css?v=1"></head><body>
 {'<div class="dev">VORSCHAU · noch nicht öffentlich</div>' if NOINDEX else ''}
@@ -270,21 +272,41 @@ def build():
     write("/fuer/", page(f"Für wen? · {BRAND}", "Finden Sie die Ratgeber, die zu Ihrer Lage passen.", "/fuer/", fuer + "</div></section>"))
     urls.append("/fuer/")
 
-    phases = []
-    for st in STAGES:
-        if not phases or phases[-1][0] != st[0]:
-            phases.append((st[0], []))
-        phases[-1][1].append(st)
+    rj = SRC / "reise.json"
+    phases = []  # (phase, [(phase, stage name, text)]) for the start page
+    for st in (json.loads(rj.read_text())["etappen"] if rj.exists() else [{"phase": a, "name": b, "sie": c} for a, b, c in STAGES]):
+        if not phases or phases[-1][0] != st["phase"]:
+            phases.append((st["phase"], []))
+        phases[-1][1].append((st["phase"], st["name"], st.get("sie", "")))
     jb = ('<section class="wrap"><div class="kick">DIE GANZE REISE</div><h1 class="h1">Vom ersten Gespräch bis zum Jahr nach der Schlüsselübergabe</h1>'
-          '<p class="lead">12 Schritte in 4 Phasen, mit einem Makler an Ihrer Seite. Was Sie tun, was Ihr Makler tut und wann Anwalt oder Notar dazukommen. Allgemeine Information, keine Beratung; Zahlen mit Stand Dezember 2026.</p><div class="jwrap"><div>')
-    nr = 0
-    for ph, sts in phases:
-        jb += f'<h2 class="phase-h">{ph}</h2>'
-        for _, t, txt in sts:
-            nr += 1
-            jb += f'<div class="stage" id="schritt-{nr}"><div class="sn">{nr}</div><div><h3>{E(t)}</h3><p>{E(txt)}</p></div></div>'
-    jb += ('</div><aside class="panel"><h3>Wann Anwalt und Notar dazukommen</h3><table><tr><th>Moment</th><th>Wer</th><th></th></tr>'
-           + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td></tr>" for a, b, c in PANEL) + f'</table></aside></div><div style="margin-top:40px">{agent_box()}</div></section>')
+          '<p class="lead">12 Etappen in 4 Phasen, mit einem Makler an Ihrer Seite. Was Sie tun, wann wer dazukommt und welche Ratgeber Sie dafür brauchen. Allgemeine Information, keine Beratung; Zahlen mit Stand Dezember 2026.</p><div class="jwrap"><div>')
+    if rj.exists():
+        # news's reise.json (T07): stages with timing, roles, dated official figures and recommended guides
+        R = json.loads(rj.read_text())
+        cur = None
+        for st in R["etappen"]:
+            if st["phase"] != cur:
+                cur = st["phase"]
+                jb += f'<h2 class="phase-h">{E(cur)}</h2>'
+            who = "".join(f'<li><b>{E(w["rolle"])}</b>: {E(w["wann"])}{" (erforderlich)" if w.get("noetig") == "erforderlich" else ""}</li>' for w in st.get("wer_dazukommt", []))
+            nums = "".join(f"<li>{E(add_eur(z))}</li>" for z in st.get("amtliche_zahlen", []))
+            recs = "".join(f'<li><a href="{arts[n]["url"]}">{E(arts[n]["title"])}</a></li>' for n in st.get("empfohlene_artikel", []) if n in arts)
+            jb += (f'<div class="stage" id="etappe-{st["etappe"]}"><div class="sn">{st["etappe"]}</div><div><div class="timing">{E(st.get("zeitraum", ""))}</div><h3>{E(st["name"])}</h3><p>{E(st.get("sie", ""))}</p>'
+                   + (f'<p class="sl">Wer dazukommt</p><ul>{who}</ul>' if who else "")
+                   + (f'<p class="sl">Amtliche Zahlen</p><ul>{nums}</ul>' if nums else "")
+                   + (f'<p class="sl">Ratgeber für diese Etappe</p><ul>{recs}</ul>' if recs else "") + "</div></div>")
+        panel = R.get("anwalt_notar_panel", [])
+        jb += ('</div><aside class="panel"><h3>Wann Anwalt und Notar dazukommen</h3><table><tr><th>Moment</th><th>Wer</th><th></th></tr>'
+               + "".join(f'<tr><td>{E(x["moment"])}</td><td>{E(x["wer"])}</td><td>{E(x.get("noetig", ""))}</td></tr>' for x in panel) + f'</table></aside></div><div style="margin-top:40px">{agent_box()}</div></section>')
+    else:
+        nr = 0
+        for ph, sts in phases:
+            jb += f'<h2 class="phase-h">{ph}</h2>'
+            for _, t, txt in sts:
+                nr += 1
+                jb += f'<div class="stage" id="etappe-{nr}"><div class="sn">{nr}</div><div><h3>{E(t)}</h3><p>{E(txt)}</p></div></div>'
+        jb += ('</div><aside class="panel"><h3>Wann Anwalt und Notar dazukommen</h3><table><tr><th>Moment</th><th>Wer</th><th></th></tr>'
+               + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td></tr>" for a, b, c in PANEL) + f'</table></aside></div><div style="margin-top:40px">{agent_box()}</div></section>')
     write("/reise/", page(f"Die ganze Reise · {BRAND}", "Immobilienkauf in Dubai in 12 Schritten, für Käufer aus Deutschland, Österreich und der Schweiz.", "/reise/", jb))
     urls.append("/reise/")
 

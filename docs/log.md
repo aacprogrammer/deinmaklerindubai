@@ -11,3 +11,4 @@
 - 2026-12-18 21:12: slogan back to "Klartext statt Verkaufsgespräch" (Daniel 21:03, final); landing page hero as in the screenshot Daniel approved. Local commit.
 - 2026-12-18 21:15: headline "…, Österreich und der Schweiz" (Daniel). Local commit.
 - 2026-12-18 21:25: euro amounts added automatically after every AED amount in the article text (ECB reference rate 18.12.2026, 1 EUR = 1,0704 USD, peg 1 USD = 3,6725 AED; rounded; note per article; env EUR_USD / EUR_RATE_DATE); German date format "Stand: 18. Dezember 2026". Local commit.
+- 2026-12-19 07:40: all 150 verified German articles (articles-T07.json) and news's reise.json (journey page: 12 stages with timing, who joins, dated figures with EUR, recommended guides; Anwalt/Notar panel); 150 covers with shelf icons (cover = link preview); 179 pages, 0 broken links, 0 phone overflow (long links wrap, German hyphenation in headings, tables scroll), 546 EUR conversions. Local commit, not pushed.

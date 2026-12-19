@@ -72,3 +72,9 @@ section.wrap{padding:48px 24px 56px}
 .stage p{margin:4px 0 0;font-size:15.5px;color:#333}.hero .big svg{opacity:.95}
 @media(max-width:600px){footer .cols{grid-template-columns:1fr}}footer a,.card h3{overflow-wrap:anywhere;hyphens:auto}
 .fx{font-size:13px;color:var(--mute,#6B7280);margin:6px 0 0}
+.stage .sl{margin:12px 0 2px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--sand)}.stage .sl+ul{margin-top:2px}
+.prose a,.prose li,.prose td{overflow-wrap:anywhere;word-break:break-word}@media(max-width:600px){.phase-h{margin-left:0!important;margin-right:0!important;width:auto!important}.jwrap{grid-template-columns:1fr!important}}
+.jwrap>div,.stage>div{min-width:0}.stage li,.stage p{overflow-wrap:anywhere}@media(max-width:600px){.prose table{display:block;overflow-x:auto;max-width:100%}}
+.panel table{width:100%;table-layout:fixed}.panel td,.panel th{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+h1,h2,h3,.card h3{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.pn a{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere;min-width:0}

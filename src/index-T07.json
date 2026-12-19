@@ -1,0 +1,5771 @@
+[
+ {
+  "number": "001",
+  "slug": "immobilie-in-dubai-kaufen-die-ganze-reise",
+  "file": "001-immobilie-in-dubai-kaufen-die-ganze-reise.md",
+  "title": "Immobilie in Dubai kaufen: die ganze Reise",
+  "description": "Der Kauf einer Immobilie in Dubai aus Deutschland, Österreich oder der Schweiz in zwölf Schritten: vom Budget über Besichtigung und Vertrag bis zum Schlüssel.",
+  "primary_question": "Welche Schritte liegen zwischen Ihrem ersten Gedanken an eine Immobilie in Dubai und dem Schlüssel in Ihrer Hand, wenn Sie aus Deutschland, Österreich oder der Schweiz kaufen?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-041",
+   "dpg-055",
+   "dpg-025",
+   "investor-001",
+   "hub-001"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 2493,
+  "links": 41,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "sources": 35,
+  "order_in_site": 1,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "002"
+ },
+ {
+  "number": "002",
+  "slug": "freehold-wo-sie-kaufen-duerfen",
+  "file": "002-freehold-wo-sie-kaufen-duerfen.md",
+  "title": "Freehold: wo Sie in Dubai Eigentum erwerben dürfen",
+  "description": "Was Freehold bedeutet, in welchen Gebieten Sie als Deutscher, Österreicher oder Schweizer volles Eigentum erwerben dürfen und was Leasehold und Nießbrauch sind.",
+  "primary_question": "In welchen Gebieten Dubais dürfen Sie als Bürger aus Deutschland, Österreich oder der Schweiz eine Immobilie zu vollem Eigentum erwerben?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-026",
+   "dpg-029",
+   "hub-023",
+   "investor-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1606,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 6,
+  "order_in_site": 2,
+  "order_in_shelf": 2,
+  "prev": "001",
+  "next": "003"
+ },
+ {
+  "number": "003",
+  "slug": "fertig-oder-off-plan",
+  "file": "003-fertig-oder-off-plan.md",
+  "title": "Fertige Immobilie oder Off-Plan: der Unterschied",
+  "description": "Eine fertige Wohnung aus zweiter Hand oder ein Neubau vom Plan: wie sich Ablauf, Zahlung, Risiko und Zeitplan unterscheiden und was die Wahl entscheidet.",
+  "primary_question": "Sollten Sie eine fertige Immobilie kaufen oder eine, die erst gebaut wird, und worin unterscheiden sich die beiden Wege im Ablauf?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   3,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-027",
+   "hub-022",
+   "dpg-053",
+   "offplan-029"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1319,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 4,
+  "order_in_site": 3,
+  "order_in_shelf": 3,
+  "prev": "002",
+  "next": "004"
+ },
+ {
+  "number": "004",
+  "slug": "selbst-wohnen-ferienwohnung-oder-vermieten",
+  "file": "004-selbst-wohnen-ferienwohnung-oder-vermieten.md",
+  "title": "Selbst wohnen, Ferienwohnung oder vermieten",
+  "description": "Ob Sie in Dubai leben, Urlaub machen oder vermieten, ändert Genehmigungen, Kosten, Visum und Steuern zu Hause. Was der Zweck Ihres Kaufs von Anfang an bestimmt.",
+  "primary_question": "Welche Regeln, Genehmigungen und Kosten ändern sich, je nachdem ob Sie in Dubai selbst wohnen, Urlaub machen oder vermieten?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "hub-039",
+   "dpg-078",
+   "buyer-030",
+   "investor-006"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1466,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 10,
+  "order_in_site": 4,
+  "order_in_shelf": 4,
+  "prev": "003",
+  "next": "005"
+ },
+ {
+  "number": "005",
+  "slug": "kaufen-in-dubai-und-zu-hause-im-vergleich",
+  "file": "005-kaufen-in-dubai-und-zu-hause-im-vergleich.md",
+  "title": "Kaufen in Dubai und zu Hause: die Unterschiede",
+  "description": "Formulare des DLD statt Notartermin, ein Grundbuch beim DLD, Übertragung im Trustee-Büro: was beim Kauf in Dubai anders läuft als in DE, AT und der Schweiz.",
+  "primary_question": "Was läuft beim Immobilienkauf in Dubai grundlegend anders als beim Kauf in Deutschland, Österreich oder der Schweiz?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-050",
+   "dpg-163",
+   "hub-042",
+   "hub-036"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1569,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 13,
+  "order_in_site": 5,
+  "order_in_shelf": 5,
+  "prev": "004",
+  "next": "006"
+ },
+ {
+  "number": "006",
+  "slug": "dld-rera-trustee-bautraeger-makler",
+  "file": "006-dld-rera-trustee-bautraeger-makler.md",
+  "title": "DLD, RERA, Trustee, Bauträger, Makler: wer macht was",
+  "description": "Die Beteiligten beim Kauf in Dubai und ihre Rollen: Grundbuchamt DLD, Aufsicht RERA, Trustee-Büro, Bauträger, Makler, Bank und Anwalt, jeweils kurz erklärt.",
+  "primary_question": "Welche Behörden und Fachleute sind an Ihrem Kauf in Dubai beteiligt, und wofür ist jeder von ihnen zuständig?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   5,
+   8,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-163",
+   "hub-042",
+   "dpg-040",
+   "hub-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1485,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 11,
+  "order_in_site": 6,
+  "order_in_shelf": 6,
+  "prev": "005",
+  "next": "007"
+ },
+ {
+  "number": "007",
+  "slug": "zeitplan-vom-ersten-gespraech-bis-zum-schluessel",
+  "file": "007-zeitplan-vom-ersten-gespraech-bis-zum-schluessel.md",
+  "title": "Vom ersten Gespräch bis zum Schlüssel: der Zeitplan",
+  "description": "Wie viele Wochen ein Kauf in Dubai dauert, bar oder mit Kredit, fertig oder Off-Plan, und welche Schritte aus der Ferne die meiste Zeit brauchen.",
+  "primary_question": "Wie lange dauert ein Kauf in Dubai vom ersten Gespräch bis zur Schlüsselübergabe, und welche Schritte kosten Käufer aus dem Ausland die meiste Zeit?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-012",
+   "hub-041",
+   "hub-014",
+   "hub-015"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1471,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 10,
+  "order_in_site": 7,
+  "order_in_shelf": 7,
+  "prev": "006",
+  "next": "008"
+ },
+ {
+  "number": "008",
+  "slug": "glossar-deutsch-englisch-arabisch",
+  "file": "008-glossar-deutsch-englisch-arabisch.md",
+  "title": "Glossar: Begriffe auf Deutsch, Englisch und Arabisch",
+  "description": "Title Deed, Oqood, NOC, MOU, Ejari und mehr: die Begriffe eines Kaufs in Dubai mit deutscher Erklärung, englischem Fachwort und arabischer Bezeichnung.",
+  "primary_question": "Was bedeuten die englischen und arabischen Fachbegriffe, die Ihnen beim Kauf in Dubai begegnen, auf Deutsch?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-024",
+   "investor-021",
+   "honest-026",
+   "handover-028"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1341,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 13,
+  "order_in_site": 8,
+  "order_in_shelf": 8,
+  "prev": "007",
+  "next": "009"
+ },
+ {
+  "number": "009",
+  "slug": "irrtuemer-beim-kauf-in-dubai",
+  "file": "009-irrtuemer-beim-kauf-in-dubai.md",
+  "title": "Irrtümer über den Immobilienkauf in Dubai",
+  "description": "Steuerfrei, Visum inklusive, kein Risiko ohne Notar? Verbreitete Annahmen von Käufern aus DACH, geprüft an den Regeln in Dubai und zu Hause.",
+  "primary_question": "Welche verbreiteten Annahmen über den Kauf in Dubai stimmen nicht, wenn man sie an den geltenden Regeln prüft?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   3
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-023",
+   "dpg-066",
+   "honest-022"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1360,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 17,
+  "order_in_site": 9,
+  "order_in_shelf": 9,
+  "prev": "008",
+  "next": "010"
+ },
+ {
+  "number": "010",
+  "slug": "fragen-vor-dem-start",
+  "file": "010-fragen-vor-dem-start.md",
+  "title": "Fragen an sich selbst, bevor Sie suchen",
+  "description": "Wofür, mit welchem Geld, wie lange halten, wer entscheidet mit: die Fragen, die Sie klären sollten, bevor Sie Inserate ansehen oder einen Makler anrufen.",
+  "primary_question": "Welche Fragen sollten Sie für sich selbst beantworten, bevor Sie mit der Suche nach einer Immobilie in Dubai beginnen?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-030",
+   "hub-009"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1168,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 14,
+  "order_in_site": 10,
+  "order_in_shelf": 10,
+  "prev": "009",
+  "next": "011"
+ },
+ {
+  "number": "011",
+  "slug": "gemeinsam-kaufen-mit-partner-oder-familie",
+  "file": "011-gemeinsam-kaufen-mit-partner-oder-familie.md",
+  "title": "Gemeinsam kaufen: mit Partner oder Familie",
+  "description": "Zu zweit oder mit Kindern im Grundbuch: wie Miteigentum in Dubai eingetragen wird, welche Unterlagen jeder braucht und was Sie vorher untereinander regeln.",
+  "primary_question": "Wie kaufen Sie in Dubai gemeinsam mit Partner oder Familie, und was müssen alle Miteigentümer dafür beitragen und vereinbaren?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1,
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-039",
+   "buyer-023",
+   "dpg-171",
+   "buyer-024"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1683,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 12,
+  "order_in_site": 11,
+  "order_in_shelf": 11,
+  "prev": "010",
+  "next": "012"
+ },
+ {
+  "number": "012",
+  "slug": "dubai-und-die-vae-bund-und-emirat",
+  "file": "012-dubai-und-die-vae-bund-und-emirat.md",
+  "title": "Dubai und die VAE: was der Bund regelt, was das Emirat",
+  "description": "Sieben Emirate, ein Staat: welche Regeln Ihres Kaufs aus Dubai kommen, etwa Grundbuch und Makleraufsicht, und welche vom Bund, etwa von der Zentralbank.",
+  "primary_question": "Welche Regeln für Ihren Immobilienkauf setzt das Emirat Dubai, und welche gelten für die ganzen Vereinigten Arabischen Emirate?",
+  "shelf": 1,
+  "shelf_name": "Start und Überblick",
+  "stage": [
+   1
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-163",
+   "dpg-172"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1260,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 13,
+  "order_in_site": 12,
+  "order_in_shelf": 12,
+  "prev": "011",
+  "next": null
+ },
+ {
+  "number": "013",
+  "slug": "was-ein-kauf-in-dubai-kostet",
+  "file": "013-was-ein-kauf-in-dubai-kostet.md",
+  "title": "Was ein Kauf in Dubai kostet, Posten für Posten",
+  "description": "Kaufpreis plus DLD-Gebühr, Trustee, Provision, Kredit und laufende Kosten: alle Posten eines Kaufs in Dubai mit Datum der Gebühren und wer sie wann zahlt.",
+  "primary_question": "Welche Kosten kommen beim Kauf einer Immobilie in Dubai zum Kaufpreis hinzu, und wann wird jeder Posten fällig?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   2,
+   7,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-043",
+   "hub-028",
+   "dpg-030",
+   "dpg-153"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 2040,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 19,
+  "sources": 13,
+  "order_in_site": 13,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "014"
+ },
+ {
+  "number": "014",
+  "slug": "dld-gebuehr-trustee-eigentumsurkunde-noc",
+  "file": "014-dld-gebuehr-trustee-eigentumsurkunde-noc.md",
+  "title": "DLD-Gebühr, Trustee, Eigentumsurkunde und NOC",
+  "description": "Die amtlichen Gebühren einer Übertragung in Dubai: der Anteil an das DLD, das Trustee-Büro, die Eigentumsurkunde und die NOC, mit Stand und Quelle.",
+  "primary_question": "Wie hoch sind die Gebühren an das DLD, das Trustee-Büro und den Bauträger bei einer Übertragung, und wer zahlt welche?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   9,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-030",
+   "offplan-008",
+   "hub-026",
+   "dpg-161"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1322,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 6,
+  "order_in_site": 14,
+  "order_in_shelf": 2,
+  "prev": "013",
+  "next": "015"
+ },
+ {
+  "number": "015",
+  "slug": "maklerprovision-in-dubai",
+  "file": "015-maklerprovision-in-dubai.md",
+  "title": "Maklerprovision in Dubai: Höhe und Fälligkeit",
+  "description": "Wie die Provision beim Kauf in Dubai vereinbart wird, wann sie fällig wird, warum die Mehrwertsteuer dazukommt und was im Maklervertrag stehen sollte.",
+  "primary_question": "Wie viel Provision zahlen Sie als Käufer in Dubai an den Makler, und wann ist sie fällig?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   7,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-006",
+   "dpg-040",
+   "honest-009"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1331,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 15,
+  "order_in_shelf": 3,
+  "prev": "014",
+  "next": "016"
+ },
+ {
+  "number": "016",
+  "slug": "kosten-einer-finanzierung",
+  "file": "016-kosten-einer-finanzierung.md",
+  "title": "Was eine Finanzierung in Dubai zusätzlich kostet",
+  "description": "Bearbeitungsgebühr, Bewertung, Eintragung der Hypothek beim DLD, Versicherungen und Vorfälligkeit: die Nebenkosten eines Kredits in den VAE im Überblick.",
+  "primary_question": "Welche Gebühren und Nebenkosten verursacht ein Kredit einer Bank in den VAE zusätzlich zu den Zinsen?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-159",
+   "dpg-037",
+   "hub-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1271,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 16,
+  "order_in_shelf": 4,
+  "prev": "015",
+  "next": "017"
+ },
+ {
+  "number": "017",
+  "slug": "servicegebuehren-vor-dem-kauf-pruefen",
+  "file": "017-servicegebuehren-vor-dem-kauf-pruefen.md",
+  "title": "Servicegebühren vor dem Kauf einschätzen",
+  "description": "Servicegebühren belasten Ihr Budget jedes Jahr. Wo Sie die genehmigten Sätze pro Quadratfuß vor dem Angebot finden und wie Sie Ihre Jahreskosten berechnen.",
+  "primary_question": "Wie finden Sie vor dem Angebot heraus, wie hoch die jährlichen Servicegebühren einer bestimmten Wohnung sein werden?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   2,
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-143",
+   "hub-031",
+   "investor-026"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1489,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 3,
+  "order_in_site": 17,
+  "order_in_shelf": 5,
+  "prev": "016",
+  "next": "018"
+ },
+ {
+  "number": "018",
+  "slug": "kosten-beim-off-plan-kauf",
+  "file": "018-kosten-beim-off-plan-kauf.md",
+  "title": "Kosten beim Off-Plan-Kauf: was wann fällig wird",
+  "description": "Buchung, Oqood, DLD-Gebühr, Raten und Schlusszahlung: welche Kosten bei einem Neubau vom Plan anfallen und in welchem Monat Sie das Geld bereithalten müssen.",
+  "primary_question": "Welche Zahlungen und Gebühren fallen bei einem Off-Plan-Kauf an, und zu welchem Zeitpunkt muss das Geld bereitstehen?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   2,
+   8,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-008",
+   "offplan-004",
+   "dpg-053"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1608,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 18,
+  "order_in_shelf": 6,
+  "prev": "017",
+  "next": "019"
+ },
+ {
+  "number": "019",
+  "slug": "laufende-kosten-nach-dem-kauf",
+  "file": "019-laufende-kosten-nach-dem-kauf.md",
+  "title": "Laufende Kosten: DEWA, Kühlung, Versicherung, Pflege",
+  "description": "Was eine Wohnung in Dubai jedes Jahr kostet, auch wenn sie leer steht: Strom und Wasser, Fernkälte, Versicherung, Instandhaltung und Gebühren der Gemeinschaft.",
+  "primary_question": "Mit welchen jährlichen Kosten müssen Sie als Eigentümer in Dubai rechnen, auch wenn Sie die Wohnung nur selten nutzen?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-003",
+   "dpg-134",
+   "dpg-135",
+   "dpg-141"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1449,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 6,
+  "order_in_site": 19,
+  "order_in_shelf": 7,
+  "prev": "018",
+  "next": "020"
+ },
+ {
+  "number": "020",
+  "slug": "euro-und-franken-in-dirham-tauschen",
+  "file": "020-euro-und-franken-in-dirham-tauschen.md",
+  "title": "Euro und Franken in Dirham: Kosten des Geldwechsels",
+  "description": "Wechselkurs, Aufschlag und Überweisungsgebühren: was der Tausch von EUR oder CHF in Dirham kostet, wie Sie Angebote vergleichen und warum der Zeitpunkt zählt.",
+  "primary_question": "Was kostet es Sie, Euro oder Franken für den Kauf in Dirham zu tauschen und zu überweisen, und wie vergleichen Sie die Angebote?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   2,
+   7,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "investor-039",
+   "dpg-061"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1431,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 20,
+  "order_in_shelf": 8,
+  "prev": "019",
+  "next": "021"
+ },
+ {
+  "number": "021",
+  "slug": "kosten-einer-besichtigungsreise",
+  "file": "021-kosten-einer-besichtigungsreise.md",
+  "title": "Was eine Besichtigungsreise nach Dubai kostet",
+  "description": "Flug, Hotel, Mietwagen, Gutachter und Termine: womit Sie für eine Reise zu Besichtigungen rechnen sollten und welche Kosten Sie mit Video-Besichtigungen sparen.",
+  "primary_question": "Mit welchen Kosten müssen Sie für eine Reise zu Besichtigungen in Dubai rechnen, und lohnt sie sich gegenüber Video-Besichtigungen?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   2,
+   6
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-048",
+   "investor-024"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1624,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 10,
+  "order_in_site": 21,
+  "order_in_shelf": 9,
+  "prev": "020",
+  "next": "022"
+ },
+ {
+  "number": "022",
+  "slug": "ihre-kostenaufstellung-vorlage",
+  "file": "022-ihre-kostenaufstellung-vorlage.md",
+  "title": "Ihre Kostenaufstellung: eine Vorlage zum Ausfüllen",
+  "description": "Eine Tabelle zum Abschreiben: Kaufpreis, Gebühren, Provision, Kredit, Wechsel, Reise und erstes Jahr, damit Ihr Gesamtbudget für Dubai vollständig ist.",
+  "primary_question": "Wie stellen Sie alle Kosten Ihres Kaufs in Dubai in einer einzigen Übersicht zusammen, damit kein Posten fehlt?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   2
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-028",
+   "investor-003",
+   "dpg-153"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1538,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 22,
+  "order_in_shelf": 10,
+  "prev": "021",
+  "next": "023"
+ },
+ {
+  "number": "023",
+  "slug": "kosten-beim-spaeteren-verkauf",
+  "file": "023-kosten-beim-spaeteren-verkauf.md",
+  "title": "Was der spätere Verkauf kosten wird",
+  "description": "Provision, NOC, Ablösung des Kredits und Gebühren: welche Kosten beim Weiterverkauf in Dubai anfallen und warum Sie diese schon beim Kauf einplanen sollten.",
+  "primary_question": "Welche Kosten entstehen, wenn Sie Ihre Immobilie in Dubai später wieder verkaufen, und wie planen Sie diese schon beim Kauf ein?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "hub-029",
+   "dpg-069",
+   "dpg-074"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1393,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 12,
+  "order_in_site": 23,
+  "order_in_shelf": 11,
+  "prev": "022",
+  "next": "024"
+ },
+ {
+  "number": "024",
+  "slug": "keine-steuer-in-dubai-aber-zu-hause",
+  "file": "024-keine-steuer-in-dubai-aber-zu-hause.md",
+  "title": "Keine Steuer in Dubai, aber vielleicht zu Hause",
+  "description": "Welche Steuern in Dubai für Eigentümer gelten, welche Gebühren dort ähnlich wirken und welche Steuern Ihrer Heimat Sie trotzdem einplanen sollten.",
+  "primary_question": "Welche Steuern fallen beim Kauf in Dubai weg, und welche Steuerposten aus Ihrer Heimat gehören trotzdem in Ihr Budget?",
+  "shelf": 2,
+  "shelf_name": "Budget und Kosten",
+  "stage": [
+   1,
+   2
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-161",
+   "dpg-160",
+   "investor-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1279,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 18,
+  "order_in_site": 24,
+  "order_in_shelf": 12,
+  "prev": "023",
+  "next": null
+ },
+ {
+  "number": "025",
+  "slug": "immobilie-in-dubai-finanzieren",
+  "file": "025-immobilie-in-dubai-finanzieren.md",
+  "title": "Eine Immobilie in Dubai finanzieren: Ihre Wege",
+  "description": "Bar, Kredit einer Bank in den VAE oder Geld von zu Hause: wie die Finanzierung eines Kaufs in Dubai abläuft, welche Regeln gelten und was Sie früh klären.",
+  "primary_question": "Wie können Sie als Käufer aus Deutschland, Österreich oder der Schweiz einen Kauf in Dubai finanzieren, und in welcher Reihenfolge gehen Sie dabei vor?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   1,
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-044",
+   "dpg-154",
+   "dpg-057",
+   "investor-009",
+   "dpg-155"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 2496,
+  "links": 18,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "sources": 25,
+  "order_in_site": 25,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "026"
+ },
+ {
+  "number": "026",
+  "slug": "bar-vae-kredit-oder-bank-zu-hause",
+  "file": "026-bar-vae-kredit-oder-bank-zu-hause.md",
+  "title": "Bar, VAE-Kredit oder Bank zu Hause: der Vergleich",
+  "description": "Barkauf, Hypothek einer Bank in den VAE oder Kredit von Ihrer Bank zu Hause: was jeder Weg verlangt, wie lange er dauert und welche Fragen die Wahl entscheiden.",
+  "primary_question": "Welcher Finanzierungsweg passt zu Ihnen: bar zahlen, eine Bank in den VAE oder ein Kredit aus Ihrer Heimat?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   1,
+   2
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-009",
+   "dpg-154",
+   "hub-014"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1568,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 26,
+  "order_in_shelf": 2,
+  "prev": "025",
+  "next": "027"
+ },
+ {
+  "number": "027",
+  "slug": "zentralbank-regeln-ohne-wohnsitz",
+  "file": "027-zentralbank-regeln-ohne-wohnsitz.md",
+  "title": "Regeln der Zentralbank für Käufer ohne Wohnsitz",
+  "description": "Beleihungsgrenze, Schuldendienstquote und Laufzeit: was die Zentralbank der VAE Banken bei Käufern ohne Wohnsitz vorgibt, mit Datum und amtlicher Quelle.",
+  "primary_question": "Welche Grenzen setzt die Zentralbank der VAE für Hypotheken an Käufer, die nicht in den Emiraten wohnen?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-155",
+   "dpg-057"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1388,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 27,
+  "order_in_shelf": 3,
+  "prev": "026",
+  "next": "028"
+ },
+ {
+  "number": "028",
+  "slug": "vorabzusage-aus-dem-ausland",
+  "file": "028-vorabzusage-aus-dem-ausland.md",
+  "title": "Die Vorabzusage einer Bank aus dem Ausland holen",
+  "description": "Eine Vorabzusage (Pre-Approval) zeigt, wie viel eine Bank in den VAE Ihnen leiht. Wie Sie sie von zu Hause beantragen und wie lange sie gilt.",
+  "primary_question": "Wie bekommen Sie von zu Hause aus eine Vorabzusage einer Bank in den VAE, und was ist sie wert?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-157",
+   "hub-044"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1326,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 5,
+  "order_in_site": 28,
+  "order_in_shelf": 4,
+  "prev": "027",
+  "next": "029"
+ },
+ {
+  "number": "029",
+  "slug": "unterlagen-fuer-eine-bank-in-den-vae",
+  "file": "029-unterlagen-fuer-eine-bank-in-den-vae.md",
+  "title": "Unterlagen für eine Bank in den VAE aus DE, AT und CH",
+  "description": "Gehaltsabrechnungen, Steuerbescheid, Kontoauszüge, Bilanzen für Selbstständige: welche Papiere aus der Heimat eine Bank in den VAE in welcher Form verlangt.",
+  "primary_question": "Welche Unterlagen aus Deutschland, Österreich oder der Schweiz verlangt eine Bank in den VAE für Ihren Kreditantrag?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "investor-031",
+   "investor-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1197,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 8,
+  "order_in_site": 29,
+  "order_in_shelf": 5,
+  "prev": "028",
+  "next": "030"
+ },
+ {
+  "number": "030",
+  "slug": "einkommen-in-euro-oder-franken-nachweisen",
+  "file": "030-einkommen-in-euro-oder-franken-nachweisen.md",
+  "title": "Einkommen in Euro oder Franken nachweisen",
+  "description": "Wie eine Bank in den VAE Ihr Einkommen in EUR oder CHF umrechnet und bewertet, welche Einkünfte sie anerkennt und wie Sie Mieten oder Boni belegen.",
+  "primary_question": "Wie rechnet eine Bank in den VAE Ihr Einkommen in Euro oder Franken an, und welche Einkünfte zählt sie mit?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "investor-034"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1271,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 6,
+  "order_in_site": 30,
+  "order_in_shelf": 6,
+  "prev": "029",
+  "next": "031"
+ },
+ {
+  "number": "031",
+  "slug": "schufa-ksv-zek-und-aecb",
+  "file": "031-schufa-ksv-zek-und-aecb.md",
+  "title": "SCHUFA, KSV1870, ZEK und AECB: wer was sieht",
+  "description": "Welche Daten aus SCHUFA, KSV1870 oder ZEK eine Bank in den VAE sieht, was die Auskunftei AECB dort speichert und welche Auskünfte Sie selbst beilegen.",
+  "primary_question": "Sieht eine Bank in den VAE Ihre Bonitätsdaten aus der Heimat, und welche Auskünfte sollten Sie selbst vorlegen?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-033"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1552,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 12,
+  "order_in_site": 31,
+  "order_in_shelf": 7,
+  "prev": "030",
+  "next": "032"
+ },
+ {
+  "number": "032",
+  "slug": "eigenkapital-aus-der-heimat",
+  "file": "032-eigenkapital-aus-der-heimat.md",
+  "title": "Eigenkapital aus der Heimat: Ihr Haus beleihen",
+  "description": "Eine Grundschuld auf Ihre Immobilie zu Hause als Eigenkapital für Dubai: wie das allgemein funktioniert, was Banken prüfen und welche Risiken bleiben.",
+  "primary_question": "Können Sie Ihre Immobilie in Deutschland, Österreich oder der Schweiz beleihen, um Eigenkapital für den Kauf in Dubai zu beschaffen?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "investor-009",
+   "buyer-022"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1448,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 6,
+  "order_in_site": 32,
+  "order_in_shelf": 8,
+  "prev": "031",
+  "next": "033"
+ },
+ {
+  "number": "033",
+  "slug": "off-plan-finanzieren",
+  "file": "033-off-plan-finanzieren.md",
+  "title": "Off-Plan finanzieren: Beleihung und Zeitpunkt",
+  "description": "Warum Banken in den VAE bei Neubauten vom Plan oft erst spät und mit niedrigerer Beleihung finanzieren und wie Sie die Raten bis dahin aus Eigenkapital tragen.",
+  "primary_question": "Ab wann und bis zu welchem Anteil finanziert eine Bank in den VAE einen Off-Plan-Kauf?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-054",
+   "offplan-010",
+   "offplan-026"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1384,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 5,
+  "order_in_site": 33,
+  "order_in_shelf": 9,
+  "prev": "032",
+  "next": "034"
+ },
+ {
+  "number": "034",
+  "slug": "bewertung-durch-die-bank",
+  "file": "034-bewertung-durch-die-bank.md",
+  "title": "Die Bewertung der Immobilie durch die Bank",
+  "description": "Wer die Bewertung macht, was sie kostet und was passiert, wenn der Wert unter dem Kaufpreis liegt: die Bankbewertung in Dubai und Ihr Eigenkapital.",
+  "primary_question": "Was passiert, wenn die Bank Ihre Wunschimmobilie niedriger bewertet als den vereinbarten Kaufpreis?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   7,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-037",
+   "buyer-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1399,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 34,
+  "order_in_shelf": 10,
+  "prev": "033",
+  "next": "035"
+ },
+ {
+  "number": "035",
+  "slug": "versicherungen-fuer-die-bank",
+  "file": "035-versicherungen-fuer-die-bank.md",
+  "title": "Versicherungen, die eine Bank verlangt",
+  "description": "Lebensversicherung und Gebäudeversicherung als Kreditbedingung: was Banken in den VAE fordern, ob Ihre Police von zu Hause reicht und was der Schutz kostet.",
+  "primary_question": "Welche Versicherungen verlangt eine Bank in den VAE für den Kredit, und darf es auch eine Police aus Ihrer Heimat sein?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "investor-038",
+   "dpg-159"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1411,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 35,
+  "order_in_shelf": 11,
+  "prev": "034",
+  "next": "036"
+ },
+ {
+  "number": "036",
+  "slug": "geldtransfer-herkunft-und-geldwaesche",
+  "file": "036-geldtransfer-herkunft-und-geldwaesche.md",
+  "title": "Geld überweisen: Herkunftsnachweis und Prüfungen",
+  "description": "Überweisungslimits, Mittelherkunft und Prüfungen gegen Geldwäsche: welche Belege Banken in DACH und in den VAE bei großen Beträgen verlangen.",
+  "primary_question": "Welche Nachweise über die Herkunft Ihres Geldes verlangen die Banken, wenn Sie einen großen Betrag nach Dubai überweisen?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "investor-039",
+   "buyer-041",
+   "dpg-061"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1631,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 18,
+  "order_in_site": 36,
+  "order_in_shelf": 12,
+  "prev": "035",
+  "next": "037"
+ },
+ {
+  "number": "037",
+  "slug": "anzahlung-aus-dem-ausland-leisten",
+  "file": "037-anzahlung-aus-dem-ausland-leisten.md",
+  "title": "Die Anzahlung aus dem Ausland leisten",
+  "description": "Wie hoch die Anzahlung ist und wie sie fließt, regelt Ihr Vertrag. Wie Sie sie aus Deutschland, Österreich oder der Schweiz leisten und sauber belegen.",
+  "primary_question": "Wie leisten Sie die Anzahlung für einen Kauf in Dubai, wenn Sie selbst noch in Deutschland, Österreich oder der Schweiz sind?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-040",
+   "hub-015",
+   "buyer-042"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1700,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 10,
+  "order_in_site": 37,
+  "order_in_shelf": 13,
+  "prev": "036",
+  "next": "038"
+ },
+ {
+  "number": "038",
+  "slug": "warum-kreditantraege-zurueckkommen",
+  "file": "038-warum-kreditantraege-zurueckkommen.md",
+  "title": "Warum Kreditanträge aus dem Ausland scheitern",
+  "description": "Fehlende Belege, falsche Einkommensberechnung, Alter, Selbstständigkeit: die häufigsten Gründe, warum Anträge aus DACH zurückkommen, und was Sie vorher prüfen.",
+  "primary_question": "Aus welchen Gründen lehnen Banken in den VAE Kreditanträge von Käufern aus dem Ausland ab oder schicken sie zurück?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-035"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1690,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 38,
+  "order_in_shelf": 14,
+  "prev": "037",
+  "next": "039"
+ },
+ {
+  "number": "039",
+  "slug": "von-der-vorabzusage-zum-kreditangebot",
+  "file": "039-von-der-vorabzusage-zum-kreditangebot.md",
+  "title": "Von der Vorabzusage zum endgültigen Kreditangebot",
+  "description": "Was zwischen Vorabzusage und endgültigem Angebot der Bank passiert: Bewertung, erneute Prüfung, Fristen, Unterschrift und was das Angebot noch kippen kann.",
+  "primary_question": "Was prüft die Bank zwischen der Vorabzusage und dem endgültigen Kreditangebot noch einmal, und wie lange dauert das?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   7,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "investor-036",
+   "hub-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1674,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 7,
+  "order_in_site": 39,
+  "order_in_shelf": 15,
+  "prev": "038",
+  "next": "040"
+ },
+ {
+  "number": "040",
+  "slug": "fragen-an-bank-oder-finanzierungsberater",
+  "file": "040-fragen-an-bank-oder-finanzierungsberater.md",
+  "title": "Fragen an die Bank oder den Finanzierungsberater",
+  "description": "Zinsbindung, EIBOR, Gebühren, Sondertilgung, islamische Finanzierung: die Fragen, die Sie einer Bank oder einem Berater in den VAE stellen, bevor Sie zusagen.",
+  "primary_question": "Welche Fragen sollten Sie einer Bank oder einem Hypothekenberater in den VAE stellen, bevor Sie ein Kreditangebot annehmen?",
+  "shelf": 3,
+  "shelf_name": "Finanzierung",
+  "stage": [
+   2,
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-156",
+   "dpg-158",
+   "dpg-159"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1423,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 11,
+  "order_in_site": 40,
+  "order_in_shelf": 16,
+  "prev": "039",
+  "next": null
+ },
+ {
+  "number": "041",
+  "slug": "vom-suchprofil-zur-auswahlliste",
+  "file": "041-vom-suchprofil-zur-auswahlliste.md",
+  "title": "Vom Suchprofil zur Auswahlliste, von zu Hause aus",
+  "description": "Wie Sie von Deutschland, Österreich oder der Schweiz aus in Dubai suchen: Suchprofil, Portale, Prüfung der Inserate, Video-Besichtigung und eine Auswahlliste.",
+  "primary_question": "Wie kommen Sie von zu Hause aus zu einer geprüften Auswahlliste von Immobilien in Dubai?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-045",
+   "homefinder-001",
+   "homefinder-031",
+   "hub-047"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 2121,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 25,
+  "sources": 12,
+  "order_in_site": 41,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "042"
+ },
+ {
+  "number": "042",
+  "slug": "ihr-suchprofil",
+  "file": "042-ihr-suchprofil.md",
+  "title": "Ihr Suchprofil: was Sie vor der Suche festlegen",
+  "description": "Budget, Zweck, Größe, Lage, fertig oder Off-Plan, Muss und Kann: wie Sie ein Suchprofil schreiben, mit dem Sie und ein Makler zielgerichtet suchen können.",
+  "primary_question": "Was gehört in Ihr Suchprofil, bevor Sie Inserate in Dubai ansehen oder einem Makler einen Auftrag geben?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   1,
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-009",
+   "homefinder-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1493,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 42,
+  "order_in_shelf": 2,
+  "prev": "041",
+  "next": "043"
+ },
+ {
+  "number": "043",
+  "slug": "suchen-auf-immobilienportalen",
+  "file": "043-suchen-auf-immobilienportalen.md",
+  "title": "Auf Immobilienportalen suchen: Filter und Alarme",
+  "description": "Wie die Portale in Dubai funktionieren, welche Filter und Suchaufträge helfen, wie Sie doppelte Inserate erkennen und aus Europa Kontakt aufnehmen.",
+  "primary_question": "Wie suchen Sie auf den Immobilienportalen in Dubai gezielt und behalten aus einer anderen Zeitzone den Überblick?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "homefinder-006",
+   "dpg-031",
+   "buyer-004"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1569,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 43,
+  "order_in_shelf": 3,
+  "prev": "042",
+  "next": "044"
+ },
+ {
+  "number": "044",
+  "slug": "inserat-genehmigung-pruefen",
+  "file": "044-inserat-genehmigung-pruefen.md",
+  "title": "Die Genehmigung eines Inserats prüfen",
+  "description": "Jedes Inserat in Dubai braucht eine Werbegenehmigung. Wie Sie die Trakheesi-Nummer und den QR-Code prüfen und was es bedeutet, wenn die Prüfung scheitert.",
+  "primary_question": "Wie prüfen Sie, ob ein Immobilieninserat in Dubai eine gültige Werbegenehmigung hat?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-002",
+   "dpg-071"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1580,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 7,
+  "order_in_site": 44,
+  "order_in_shelf": 4,
+  "prev": "043",
+  "next": "045"
+ },
+ {
+  "number": "045",
+  "slug": "video-besichtigung-so-laeuft-sie-ab",
+  "file": "045-video-besichtigung-so-laeuft-sie-ab.md",
+  "title": "Video-Besichtigungen: so laufen sie ab",
+  "description": "Wer filmt, wie lange es dauert, welche Technik Sie brauchen und wie Sie eine Live-Besichtigung aus Europa steuern, damit Sie mehr sehen als in den Fotos.",
+  "primary_question": "Wie läuft eine Video-Besichtigung in Dubai ab, und wie steuern Sie sie von zu Hause aus?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   4
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-046"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1478,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 45,
+  "order_in_shelf": 5,
+  "prev": "044",
+  "next": "046"
+ },
+ {
+  "number": "046",
+  "slug": "checkliste-video-besichtigung",
+  "file": "046-checkliste-video-besichtigung.md",
+  "title": "Checkliste Video-Besichtigung, Raum für Raum",
+  "description": "Wasserflecken, Klimaanlage, Fenster, Ausblick, Geräusche: eine Checkliste für jeden Raum, die Sie bei der Video-Besichtigung Punkt für Punkt abarbeiten.",
+  "primary_question": "Worauf achten Sie in jedem Raum während einer Video-Besichtigung, damit Ihnen nichts Wichtiges entgeht?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   4,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "homefinder-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1425,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 6,
+  "order_in_site": 46,
+  "order_in_shelf": 6,
+  "prev": "045",
+  "next": "047"
+ },
+ {
+  "number": "047",
+  "slug": "stadtteil-nach-bedarf-waehlen",
+  "file": "047-stadtteil-nach-bedarf-waehlen.md",
+  "title": "Den Stadtteil nach Ihrem Bedarf wählen",
+  "description": "Strand, Stadt, Familie, Ruhe oder Nähe zum Flughafen: wie Sie Stadtteile in Dubai nach Ihren Bedürfnissen vergleichen, ohne sich auf Ranglisten zu verlassen.",
+  "primary_question": "Wie finden Sie den Stadtteil in Dubai, der zu Ihrem Leben oder Ihrem Vermietungsziel passt?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "homefinder-005",
+   "dpg-089",
+   "homefinder-003"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1371,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 47,
+  "order_in_shelf": 7,
+  "prev": "046",
+  "next": "048"
+ },
+ {
+  "number": "048",
+  "slug": "wohnung-reihenhaus-oder-villa",
+  "file": "048-wohnung-reihenhaus-oder-villa.md",
+  "title": "Wohnung, Reihenhaus oder Villa",
+  "description": "Was Sie bei Wohnung, Townhouse und Villa in Dubai jeweils besitzen, was Gemeinschaftsregeln, Servicegebühren und Pflege bedeuten und was für Ihren Zweck passt.",
+  "primary_question": "Ist eine Wohnung, ein Reihenhaus oder eine Villa in Dubai die passende Wahl für Sie, und was besitzen Sie jeweils genau?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-028",
+   "buyer-015",
+   "homefinder-008"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1380,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 7,
+  "order_in_site": 48,
+  "order_in_shelf": 8,
+  "prev": "047",
+  "next": "049"
+ },
+ {
+  "number": "049",
+  "slug": "das-gebaeude-pruefen",
+  "file": "049-das-gebaeude-pruefen.md",
+  "title": "Das Gebäude prüfen: Kühlung, Parken, Aufzüge",
+  "description": "Fernkälte oder eigene Anlage, Stellplätze, Aufzüge, Brandschutz, Fassade: was Sie am Gebäude prüfen, nicht nur an der Wohnung, und wen Sie fragen.",
+  "primary_question": "Welche Punkte am Gebäude, nicht nur an der Wohnung selbst, sollten Sie vor einem Angebot prüfen?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   4,
+   5,
+   6
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "homefinder-009",
+   "buyer-018"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1416,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 8,
+  "order_in_site": 49,
+  "order_in_shelf": 9,
+  "prev": "048",
+  "next": "050"
+ },
+ {
+  "number": "050",
+  "slug": "besichtigungsreise-in-drei-tagen",
+  "file": "050-besichtigungsreise-in-drei-tagen.md",
+  "title": "Eine Besichtigungsreise in drei Tagen planen",
+  "description": "Ein Plan für drei Tage in Dubai: Termine bündeln, Stadtteile zu verschiedenen Uhrzeiten sehen, Gebäude prüfen und Unterlagen sammeln, bevor Sie wieder abreisen.",
+  "primary_question": "Wie planen Sie drei Tage in Dubai so, dass Sie danach eine fundierte Entscheidung treffen können?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   6
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-048",
+   "investor-024",
+   "homefinder-033"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1576,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 50,
+  "order_in_shelf": 10,
+  "prev": "049",
+  "next": "051"
+ },
+ {
+  "number": "051",
+  "slug": "die-zweite-besichtigung",
+  "file": "051-die-zweite-besichtigung.md",
+  "title": "Die zweite Besichtigung: was Sie erneut ansehen",
+  "description": "Bei der zweiten Besichtigung geht es um Details: Geräusche, Licht am Abend, Zustand der Anlagen, Nachbarschaft. Was Sie erneut prüfen und wen Sie mitnehmen.",
+  "primary_question": "Worauf achten Sie bei der zweiten Besichtigung, das Ihnen beim ersten Mal entgangen sein könnte?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   5,
+   6
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-006",
+   "buyer-027"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1496,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 4,
+  "order_in_site": 51,
+  "order_in_shelf": 11,
+  "prev": "050",
+  "next": "052"
+ },
+ {
+  "number": "052",
+  "slug": "aus-der-ferne-entscheiden-bewertungsbogen",
+  "file": "052-aus-der-ferne-entscheiden-bewertungsbogen.md",
+  "title": "Aus der Ferne entscheiden: ein Bewertungsbogen",
+  "description": "Ein Bewertungsbogen mit gewichteten Kriterien, mit dem Sie zwei oder drei Immobilien aus der Ferne vergleichen und Ihre Entscheidung begründen.",
+  "primary_question": "Wie vergleichen Sie zwei oder drei Immobilien in Dubai systematisch, wenn Sie nicht vor Ort sind?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "homefinder-035",
+   "hub-033"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1398,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 52,
+  "order_in_shelf": 12,
+  "prev": "051",
+  "next": "053"
+ },
+ {
+  "number": "053",
+  "slug": "kaufen-ohne-besichtigung",
+  "file": "053-kaufen-ohne-besichtigung.md",
+  "title": "Kaufen ohne Besichtigung vor Ort: Risiken",
+  "description": "Kaufen, ohne die Wohnung betreten zu haben: welche Risiken bleiben, wie Gutachter, Video und Vertrag sie verringern und wann Sie doch hinfliegen.",
+  "primary_question": "Welche Risiken gehen Sie ein, wenn Sie eine Immobilie in Dubai kaufen, ohne sie selbst gesehen zu haben, und wie sichern Sie sich ab?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   4,
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-047",
+   "dpg-032",
+   "hub-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1449,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 53,
+  "order_in_shelf": 13,
+  "prev": "052",
+  "next": "054"
+ },
+ {
+  "number": "054",
+  "slug": "auswahl-wenn-sie-vermieten-wollen",
+  "file": "054-auswahl-wenn-sie-vermieten-wollen.md",
+  "title": "Wenn Sie vermieten wollen: was bei der Auswahl zählt",
+  "description": "Gebäuderegeln zur Ferienvermietung, Nachfrage, Ausstattung und Servicegebühren: was Sie schon bei der Suche prüfen, wenn Sie vermieten wollen.",
+  "primary_question": "Welche Eigenschaften einer Immobilie sollten Sie schon bei der Suche prüfen, wenn Sie sie langfristig oder als Ferienwohnung vermieten wollen?",
+  "shelf": 4,
+  "shelf_name": "Suchen und Besichtigen",
+  "stage": [
+   3,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-030",
+   "dpg-078",
+   "investor-015"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1593,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 13,
+  "order_in_site": 54,
+  "order_in_shelf": 14,
+  "prev": "053",
+  "next": null
+ },
+ {
+  "number": "055",
+  "slug": "off-plan-kaufen-die-pruefpunkte",
+  "file": "055-off-plan-kaufen-die-pruefpunkte.md",
+  "title": "Off-Plan von zu Hause kaufen: die Prüfpunkte",
+  "description": "Ein Neubau vom Plan, gekauft aus der Ferne: Bauträger und Projekt prüfen, Treuhandkonto, Vertrag, Oqood, Raten, Verzug und Übergabe der Reihe nach.",
+  "primary_question": "Welche Punkte müssen Sie prüfen, wenn Sie von Deutschland, Österreich oder der Schweiz aus eine Immobilie vom Plan in Dubai kaufen?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   3,
+   5,
+   8,
+   10,
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "offplan-001",
+   "dpg-041",
+   "offplan-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 2470,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 23,
+  "sources": 17,
+  "order_in_site": 55,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "056"
+ },
+ {
+  "number": "056",
+  "slug": "bautraeger-und-projekt-pruefen",
+  "file": "056-bautraeger-und-projekt-pruefen.md",
+  "title": "Bauträger und Projekt mit den Werkzeugen des DLD prüfen",
+  "description": "Wie Sie im Register des DLD prüfen, ob ein Bauträger zugelassen und das Projekt registriert ist und wie weit der Bau ist, bevor Sie etwas zahlen.",
+  "primary_question": "Wie prüfen Sie mit den amtlichen Werkzeugen des DLD, ob ein Bauträger und sein Projekt registriert sind und wie weit der Bau ist?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-042",
+   "offplan-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1584,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 10,
+  "order_in_site": 56,
+  "order_in_shelf": 2,
+  "prev": "055",
+  "next": "057"
+ },
+ {
+  "number": "057",
+  "slug": "treuhandkonto-escrow",
+  "file": "057-treuhandkonto-escrow.md",
+  "title": "Das Treuhandkonto: wie Ihre Raten geschützt sind",
+  "description": "Wie das Escrow-Konto in Dubai funktioniert, wer das Geld nach Baufortschritt freigibt, wie Sie die Kontonummer prüfen und wohin Sie nie zahlen.",
+  "primary_question": "Wie schützt das Treuhandkonto Ihre Off-Plan-Zahlungen, und wie prüfen Sie, dass Sie auf das richtige Konto zahlen?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   5,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-043"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1407,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 57,
+  "order_in_shelf": 3,
+  "prev": "056",
+  "next": "058"
+ },
+ {
+  "number": "058",
+  "slug": "off-plan-kaufvertrag-spa-erklaert",
+  "file": "058-off-plan-kaufvertrag-spa-erklaert.md",
+  "title": "Der Off-Plan-Kaufvertrag (SPA) verständlich erklärt",
+  "description": "Die wichtigsten Klauseln eines SPA für Neubauten auf Deutsch: Fläche, Fertigstellung, Verzug, Rücktritt, Ausstattung, Mängel und was Sie markieren.",
+  "primary_question": "Was steht in einem Off-Plan-Kaufvertrag eines Bauträgers in Dubai, und welche Klauseln sollten Sie vor der Unterschrift markieren?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-003",
+   "dpg-044",
+   "offplan-031"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1728,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 58,
+  "order_in_shelf": 4,
+  "prev": "057",
+  "next": "059"
+ },
+ {
+  "number": "059",
+  "slug": "zahlungsplaene-lesen",
+  "file": "059-zahlungsplaene-lesen.md",
+  "title": "Zahlungspläne lesen: Raten und Meilensteine",
+  "description": "Raten nach Baufortschritt oder nach Datum, Zahlungen nach der Übergabe, Strafen bei Verzug: wie Sie einen Zahlungsplan lesen und mit Ihrem Budget abgleichen.",
+  "primary_question": "Wie lesen Sie den Zahlungsplan eines Off-Plan-Projekts, und was passiert, wenn Sie eine Rate zu spät zahlen?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   2,
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-004",
+   "offplan-005",
+   "dpg-046"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1795,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 9,
+  "order_in_site": 59,
+  "order_in_shelf": 5,
+  "prev": "058",
+  "next": "060"
+ },
+ {
+  "number": "060",
+  "slug": "oqood-registrierung",
+  "file": "060-oqood-registrierung.md",
+  "title": "Oqood: die Registrierung Ihres Off-Plan-Kaufs",
+  "description": "Was die Oqood-Registrierung beim DLD ist, wer sie veranlasst, was sie kostet und wie Sie prüfen, dass Ihr Kauf bis zur Eigentumsurkunde eingetragen ist.",
+  "primary_question": "Was ist die Oqood-Registrierung, und wie prüfen Sie, dass Ihr Off-Plan-Kauf beim DLD eingetragen ist?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   8,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-045",
+   "offplan-008",
+   "offplan-034"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1453,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 60,
+  "order_in_shelf": 6,
+  "prev": "059",
+  "next": "061"
+ },
+ {
+  "number": "061",
+  "slug": "bauverzoegerung-und-das-gesetz",
+  "file": "061-bauverzoegerung-und-das-gesetz.md",
+  "title": "Verzögerungen beim Bau: was das Gesetz vorsieht",
+  "description": "Wenn der Fertigstellungstermin verstreicht: was das Recht in Dubai vorsieht, was im Vertrag steht, welche Schritte Sie gehen und an wen Sie sich wenden können.",
+  "primary_question": "Welche Rechte haben Sie, wenn Ihr Off-Plan-Projekt in Dubai nicht zum vereinbarten Termin fertig wird?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-006",
+   "offplan-015",
+   "dpg-047"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1418,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 61,
+  "order_in_shelf": 7,
+  "prev": "060",
+  "next": "062"
+ },
+ {
+  "number": "062",
+  "slug": "ruecktritt-und-rueckerstattung",
+  "file": "062-ruecktritt-und-rueckerstattung.md",
+  "title": "Rücktritt und Rückerstattung bei Off-Plan",
+  "description": "Wann ein Bauträger einen Vertrag kündigen darf, was Sie bei Rücktritt zurückbekommen, welche Abzüge erlaubt sind und wann ein Projekt gestrichen wird.",
+  "primary_question": "Was bekommen Sie zurück, wenn ein Off-Plan-Vertrag gekündigt oder ein Projekt in Dubai abgesagt wird?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   8,
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-007",
+   "dpg-047"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1520,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 6,
+  "order_in_site": 62,
+  "order_in_shelf": 8,
+  "prev": "061",
+  "next": "063"
+ },
+ {
+  "number": "063",
+  "slug": "weiterverkauf-vor-fertigstellung",
+  "file": "063-weiterverkauf-vor-fertigstellung.md",
+  "title": "Weiterverkauf vor Fertigstellung",
+  "description": "Eine Off-Plan-Einheit vor der Übergabe weitergeben: welcher Anteil bezahlt sein muss, welche NOC und Gebühren anfallen und was beide Seiten brauchen.",
+  "primary_question": "Unter welchen Bedingungen dürfen Sie eine Off-Plan-Einheit vor der Fertigstellung weiterverkaufen, und was kostet das?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-009",
+   "dpg-048",
+   "offplan-035"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1532,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 9,
+  "order_in_site": 63,
+  "order_in_shelf": 9,
+  "prev": "062",
+  "next": "064"
+ },
+ {
+  "number": "064",
+  "slug": "flaechenangaben-im-off-plan-vertrag",
+  "file": "064-flaechenangaben-im-off-plan-vertrag.md",
+  "title": "Flächenangaben bei Off-Plan richtig lesen",
+  "description": "Wohnfläche, Balkon, Gesamtfläche in Quadratfuß: wie Bauträger in Dubai Flächen angeben, wie Sie Preise pro Fläche vergleichen und was bei einer Abweichung gilt.",
+  "primary_question": "Wie lesen Sie die Flächenangaben eines Off-Plan-Projekts, und was gilt, wenn die fertige Einheit kleiner ist als im Vertrag?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   5,
+   7,
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1382,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 64,
+  "order_in_shelf": 10,
+  "prev": "063",
+  "next": "065"
+ },
+ {
+  "number": "065",
+  "slug": "raten-aus-dem-ausland-zahlen",
+  "file": "065-raten-aus-dem-ausland-zahlen.md",
+  "title": "Off-Plan-Raten über Jahre aus dem Ausland zahlen",
+  "description": "Wie Sie Raten aus Deutschland, Österreich oder der Schweiz pünktlich auf das Treuhandkonto zahlen, Wechselkurse einplanen und jede Zahlung sauber belegen.",
+  "primary_question": "Wie zahlen Sie Off-Plan-Raten über mehrere Jahre aus Ihrer Heimat, ohne Fristen zu versäumen?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   8,
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-033"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1691,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 9,
+  "order_in_site": 65,
+  "order_in_shelf": 11,
+  "prev": "064",
+  "next": "066"
+ },
+ {
+  "number": "066",
+  "slug": "uebergabe-einer-off-plan-einheit",
+  "file": "066-uebergabe-einer-off-plan-einheit.md",
+  "title": "Fertigstellung und Übergabe einer Off-Plan-Einheit",
+  "description": "Die Mitteilung über die Fertigstellung, die Schlusszahlung, die Umschreibung vom Oqood zur Eigentumsurkunde und die Schlüssel: der Ablauf und Ihre Fristen.",
+  "primary_question": "Was passiert, wenn der Bauträger die Fertigstellung meldet, und welche Fristen laufen dann für Sie?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   10,
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-021",
+   "dpg-049",
+   "handover-001",
+   "handover-002"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1435,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 66,
+  "order_in_shelf": 12,
+  "prev": "065",
+  "next": "067"
+ },
+ {
+  "number": "067",
+  "slug": "maengelhaftung-bei-neubauten",
+  "file": "067-maengelhaftung-bei-neubauten.md",
+  "title": "Mängelhaftung bei Neubauten: was das Gesetz verspricht",
+  "description": "Ein Jahr für Ausstattung, zehn Jahre für die Statik: was Gesetz und Vertrag in Dubai an Haftung des Bauträgers vorsehen und worauf Sie vorher achten.",
+  "primary_question": "Für welche Mängel haftet der Bauträger in Dubai nach dem Gesetz und nach Ihrem Vertrag, und wie lange?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   7,
+   8,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-022",
+   "dpg-051"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1473,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 67,
+  "order_in_shelf": 13,
+  "prev": "066",
+  "next": "068"
+ },
+ {
+  "number": "068",
+  "slug": "werbeversprechen-und-verkaufsveranstaltungen",
+  "file": "068-werbeversprechen-und-verkaufsveranstaltungen.md",
+  "title": "Werbeversprechen und Verkaufsabende hinterfragen",
+  "description": "Renditeversprechen, Rabatte nur heute, Visum inklusive: wie Sie Aussagen auf deutschsprachigen Verkaufsabenden, in Webinaren und Prospekten prüfen.",
+  "primary_question": "Wie prüfen Sie die Versprechen, die Ihnen auf Verkaufsveranstaltungen und Webinaren zu Off-Plan-Projekten in Dubai gemacht werden?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   3,
+   5,
+   7
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-012",
+   "offplan-020",
+   "honest-012",
+   "dpg-052"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1332,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 10,
+  "order_in_site": 68,
+  "order_in_shelf": 14,
+  "prev": "067",
+  "next": "069"
+ },
+ {
+  "number": "069",
+  "slug": "fragen-an-den-bautraeger",
+  "file": "069-fragen-an-den-bautraeger.md",
+  "title": "Fragen an den Bauträger vor der Buchung",
+  "description": "Was Sie den Bauträger vor der Buchung fragen: Registrierung, Treuhandkonto, Fertigstellung, Zahlungsplan, Servicegebühren und Weiterverkauf.",
+  "primary_question": "Welche Fragen sollten Sie einem Bauträger in Dubai stellen, bevor Sie eine Buchung unterschreiben?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-025",
+   "offplan-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1391,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 10,
+  "order_in_site": 69,
+  "order_in_shelf": 15,
+  "prev": "068",
+  "next": "070"
+ },
+ {
+  "number": "070",
+  "slug": "off-plan-aus-der-ferne-buchen",
+  "file": "070-off-plan-aus-der-ferne-buchen.md",
+  "title": "Off-Plan buchen, ohne nach Dubai zu reisen",
+  "description": "Reservierung, Identitätsprüfung, Unterschrift und erste Rate aus der Ferne: wie die Buchung eines Neubaus ohne Reise abläuft und wann eine Vollmacht hilft.",
+  "primary_question": "Wie buchen und unterschreiben Sie einen Off-Plan-Kauf in Dubai, ohne dafür anzureisen?",
+  "shelf": 5,
+  "shelf_name": "Off-Plan",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "offplan-016",
+   "offplan-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1417,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 9,
+  "order_in_site": 70,
+  "order_in_shelf": 16,
+  "prev": "069",
+  "next": null
+ },
+ {
+  "number": "071",
+  "slug": "vom-angebot-zur-eigentumsurkunde",
+  "file": "071-vom-angebot-zur-eigentumsurkunde.md",
+  "title": "Vom Angebot zur Eigentumsurkunde",
+  "description": "Der Weg einer fertigen Immobilie vom ersten Angebot über Form F, Anzahlung und NOC bis zur Übertragung beim Trustee und zur Eigentumsurkunde.",
+  "primary_question": "Welche Schritte folgen in Dubai auf ein angenommenes Angebot, bis die Eigentumsurkunde auf Ihren Namen ausgestellt ist?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-012",
+   "dpg-025",
+   "hub-011",
+   "hub-027"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1934,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 26,
+  "sources": 9,
+  "order_in_site": 71,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "072"
+ },
+ {
+  "number": "072",
+  "slug": "ein-angebot-machen-und-verhandeln",
+  "file": "072-ein-angebot-machen-und-verhandeln.md",
+  "title": "Ein Angebot machen und verhandeln",
+  "description": "Wie Sie mit Verkaufsdaten des DLD einen Preis begründen, schriftlich anbieten, auf Gegenangebote reagieren und was außer dem Preis verhandelbar ist.",
+  "primary_question": "Wie begründen Sie in Dubai ein Kaufangebot und verhandeln mit dem Verkäufer über Preis und Bedingungen?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "hub-011",
+   "buyer-007",
+   "buyer-008"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1500,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 72,
+  "order_in_shelf": 2,
+  "prev": "071",
+  "next": "073"
+ },
+ {
+  "number": "073",
+  "slug": "form-b-und-form-f-erklaert",
+  "file": "073-form-b-und-form-f-erklaert.md",
+  "title": "Form B und Form F (MOU) verständlich erklärt",
+  "description": "Die RERA-Formulare beim Kauf: Form B als Vertrag mit Ihrem Makler und Form F als Vorvertrag mit dem Verkäufer, Klausel für Klausel auf Deutsch erläutert.",
+  "primary_question": "Was regeln Form B und Form F beim Kauf in Dubai, und wozu verpflichten Sie sich mit Ihrer Unterschrift?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-007",
+   "dpg-034",
+   "buyer-003"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1791,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 7,
+  "order_in_site": 73,
+  "order_in_shelf": 3,
+  "prev": "072",
+  "next": "074"
+ },
+ {
+  "number": "074",
+  "slug": "sonderbedingungen-im-form-f",
+  "file": "074-sonderbedingungen-im-form-f.md",
+  "title": "Sonderbedingungen im Form F",
+  "description": "Finanzierungsvorbehalt, Gutachten, Möbel, Übergabetermin: welche Sonderbedingungen Käufer in Form F aufnehmen und wie Sie diese eindeutig formulieren lassen.",
+  "primary_question": "Welche eigenen Bedingungen können Sie in Form F aufnehmen, um sich als Käufer abzusichern?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-033",
+   "buyer-034",
+   "buyer-009"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1504,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 74,
+  "order_in_shelf": 4,
+  "prev": "073",
+  "next": "075"
+ },
+ {
+  "number": "075",
+  "slug": "anzahlung-und-schecks-beim-kauf",
+  "file": "075-anzahlung-und-schecks-beim-kauf.md",
+  "title": "Die Anzahlung beim Kauf: Scheck und Verwahrung",
+  "description": "Wie die Anzahlung bei einem Kauf in Dubai hinterlegt wird, wer den Scheck verwahrt, auf wen er ausgestellt wird und wann das Geld an den Verkäufer geht.",
+  "primary_question": "Wer verwahrt Ihre Anzahlung nach der Unterschrift von Form F, und wann erhält der Verkäufer das Geld?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-006",
+   "dpg-073",
+   "hub-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1489,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 75,
+  "order_in_shelf": 5,
+  "prev": "074",
+  "next": "076"
+ },
+ {
+  "number": "076",
+  "slug": "eigentum-und-verkaeufer-pruefen",
+  "file": "076-eigentum-und-verkaeufer-pruefen.md",
+  "title": "Eigentum und Verkäufer vor dem Kauf prüfen",
+  "description": "Grundbucheintrag, Hypothek, offene Servicegebühren, Mietvertrag: welche Unterlagen Sie vom Verkäufer verlangen und wie Sie sie amtlich abgleichen.",
+  "primary_question": "Welche Unterlagen über Eigentum, Belastungen und offene Rechnungen sollten Sie vom Verkäufer verlangen, bevor Sie sich binden?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   5,
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-010",
+   "dpg-164",
+   "buyer-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1405,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 11,
+  "order_in_site": 76,
+  "order_in_shelf": 6,
+  "prev": "075",
+  "next": "077"
+ },
+ {
+  "number": "077",
+  "slug": "noc-des-bautraegers",
+  "file": "077-noc-des-bautraegers.md",
+  "title": "Die NOC des Bauträgers: was sie ist und wie lange sie dauert",
+  "description": "Ohne Unbedenklichkeitsbescheinigung des Bauträgers keine Übertragung. Was die NOC bestätigt, wer sie beantragt, was sie kostet und was sie aufhält.",
+  "primary_question": "Warum braucht eine Übertragung in Dubai die NOC des Bauträgers, und was kann sie verzögern?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   9
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-026",
+   "dpg-035"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1268,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 77,
+  "order_in_shelf": 7,
+  "prev": "076",
+  "next": "078"
+ },
+ {
+  "number": "078",
+  "slug": "uebertragungstag-beim-trustee",
+  "file": "078-uebertragungstag-beim-trustee.md",
+  "title": "Der Übertragungstag beim Trustee-Büro",
+  "description": "Wer am Übertragungstag im Trustee-Büro erscheinen muss, welche Schecks und Ausweise mitgebracht werden und wie die Eigentumsurkunde auf Ihren Namen entsteht.",
+  "primary_question": "Was passiert am Tag der Übertragung im Trustee-Büro, und was müssen Sie oder Ihr Bevollmächtigter mitbringen?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-027",
+   "dpg-036"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1243,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 78,
+  "order_in_shelf": 8,
+  "prev": "077",
+  "next": "079"
+ },
+ {
+  "number": "079",
+  "slug": "vermietete-wohnung-kaufen",
+  "file": "079-vermietete-wohnung-kaufen.md",
+  "title": "Eine vermietete Wohnung kaufen",
+  "description": "Der Mieter bleibt, der Vertrag läuft weiter: was beim Kauf einer vermieteten Wohnung in Dubai übergeht, welche Papiere Sie brauchen und wann Sie einziehen.",
+  "primary_question": "Was geschieht mit dem bestehenden Mietvertrag, wenn Sie eine vermietete Wohnung in Dubai kaufen?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   5,
+   7,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-038",
+   "buyer-014",
+   "investor-025"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1472,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 9,
+  "order_in_site": 79,
+  "order_in_shelf": 9,
+  "prev": "078",
+  "next": "080"
+ },
+ {
+  "number": "080",
+  "slug": "kauf-mit-hypothek-im-ablauf",
+  "file": "080-kauf-mit-hypothek-im-ablauf.md",
+  "title": "Kauf mit Hypothek: was sich im Ablauf ändert",
+  "description": "Mit Kredit läuft der Kauf über die Bank: Schecks der Bank, Eintragung der Hypothek, Ablösung eines Kredits des Verkäufers und ein längerer Zeitplan.",
+  "primary_question": "Wie verändert ein Kredit den Ablauf zwischen Form F und Übertragung, und wer stellt dann welche Schecks aus?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   8,
+   9,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "hub-013",
+   "dpg-037",
+   "buyer-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1440,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 80,
+  "order_in_shelf": 10,
+  "prev": "079",
+  "next": "081"
+ },
+ {
+  "number": "081",
+  "slug": "wann-ein-anwalt-sinnvoll-ist",
+  "file": "081-wann-ein-anwalt-sinnvoll-ist.md",
+  "title": "Wann ein Anwalt in den VAE sinnvoll ist",
+  "description": "Ein Anwalt ist beim Kauf in Dubai keine Pflicht, aber oft hilfreich: bei Off-Plan-Verträgen, Firmenkäufen, Vollmachten, Erbfragen oder Streit.",
+  "primary_question": "In welchen Fällen lohnt es sich, für Ihren Kauf in Dubai einen Anwalt einzuschalten, obwohl es keine Pflicht ist?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   5,
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-049",
+   "buyer-045"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1369,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 9,
+  "order_in_site": 81,
+  "order_in_shelf": 11,
+  "prev": "080",
+  "next": "082"
+ },
+ {
+  "number": "082",
+  "slug": "was-ein-immobilienanwalt-tut",
+  "file": "082-was-ein-immobilienanwalt-tut.md",
+  "title": "Was ein Immobilienanwalt in Dubai tut und kostet",
+  "description": "Vertragsprüfung, Due Diligence, Vertretung bei der Übertragung: was ein Immobilienanwalt in Dubai leistet und wie seine Honorare üblich berechnet werden.",
+  "primary_question": "Welche Leistungen erbringt ein Immobilienanwalt in Dubai, und wie werden seine Honorare berechnet?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-031",
+   "buyer-045",
+   "offplan-031"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1407,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 82,
+  "order_in_shelf": 12,
+  "prev": "081",
+  "next": "083"
+ },
+ {
+  "number": "083",
+  "slug": "fragen-an-den-anwalt",
+  "file": "083-fragen-an-den-anwalt.md",
+  "title": "Fragen an den Anwalt vor der Unterschrift",
+  "description": "Was Sie einen Anwalt in Dubai vor der Unterschrift unter Form F oder einen Kaufvertrag fragen: Rücktritt, Fristen, Strafen, Vollmacht und Ihre Lage.",
+  "primary_question": "Welche Fragen sollten Sie Ihrem Anwalt stellen, bevor Sie in Dubai einen Kaufvertrag unterschreiben?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1200,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 6,
+  "order_in_site": 83,
+  "order_in_shelf": 13,
+  "prev": "082",
+  "next": "084"
+ },
+ {
+  "number": "084",
+  "slug": "wenn-der-kauf-platzt",
+  "file": "084-wenn-der-kauf-platzt.md",
+  "title": "Wenn der Kauf platzt: Anzahlung und nächste Schritte",
+  "description": "Bank sagt ab, NOC kommt nicht, Verkäufer zieht zurück: was mit Ihrer Anzahlung geschieht, welche Fristen Form F setzt und wo Sie Streitfälle klären lassen.",
+  "primary_question": "Was passiert mit Ihrer Anzahlung und Ihren Rechten, wenn ein Kauf in Dubai vor der Übertragung scheitert?",
+  "shelf": 6,
+  "shelf_name": "Kaufen und Unterschreiben",
+  "stage": [
+   8,
+   9,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "hub-034",
+   "buyer-044",
+   "hub-035"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1706,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 9,
+  "order_in_site": 84,
+  "order_in_shelf": 14,
+  "prev": "083",
+  "next": null
+ },
+ {
+  "number": "085",
+  "slug": "notar-und-vollmacht-beim-kauf-in-dubai",
+  "file": "085-notar-und-vollmacht-beim-kauf-in-dubai.md",
+  "title": "Notar und Vollmacht beim Kauf in Dubai: wann was nötig ist",
+  "description": "In Dubai ist beim Kauf kein Notar Pflicht. Wann Sie trotzdem einen brauchen: für die Vollmacht, für Firmenunterlagen und für die Legalisation zu Hause.",
+  "primary_question": "Wann brauchen Sie beim Kauf in Dubai einen Notar oder eine Vollmacht, und wann kommen Sie ohne beides aus?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   6,
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "hub-050",
+   "hub-051",
+   "dpg-165",
+   "dpg-056",
+   "buyer-036"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 2498,
+  "links": 16,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "sources": 20,
+  "order_in_site": 85,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "086"
+ },
+ {
+  "number": "086",
+  "slug": "vollmacht-fuer-den-kauf-inhalt-und-form",
+  "file": "086-vollmacht-fuer-den-kauf-inhalt-und-form.md",
+  "title": "Die Vollmacht für den Kauf: Inhalt und Form",
+  "description": "Was eine Vollmacht für den Kauf in Dubai abdecken muss: Objekt, Befugnisse, Zahlungen, Dauer und Sprache, und warum allgemeine Vollmachten scheitern.",
+  "primary_question": "Was muss in einer Vollmacht für den Immobilienkauf in Dubai stehen, damit das Trustee-Büro sie annimmt?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-035",
+   "investor-043",
+   "dpg-165"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1504,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 5,
+  "order_in_site": 86,
+  "order_in_shelf": 2,
+  "prev": "085",
+  "next": "087"
+ },
+ {
+  "number": "087",
+  "slug": "vollmacht-aus-deutschland",
+  "file": "087-vollmacht-aus-deutschland.md",
+  "title": "Vollmacht aus Deutschland: die Kette der Beglaubigung",
+  "description": "Notar, Überbeglaubigung, Legalisation bei der Botschaft der VAE und Beglaubigung durch das Außenministerium: die Kette für eine Vollmacht aus Deutschland.",
+  "primary_question": "Welche Beglaubigungen braucht eine in Deutschland unterschriebene Vollmacht, bevor sie in Dubai verwendet werden kann?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "DE"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036",
+   "dpg-056"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1365,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 11,
+  "order_in_site": 87,
+  "order_in_shelf": 3,
+  "prev": "086",
+  "next": "088"
+ },
+ {
+  "number": "088",
+  "slug": "vollmacht-aus-oesterreich",
+  "file": "088-vollmacht-aus-oesterreich.md",
+  "title": "Vollmacht aus Österreich: die Kette der Beglaubigung",
+  "description": "Notar, Beglaubigung durch österreichische Behörden, Botschaft der VAE und Außenministerium: welche Schritte eine Vollmacht aus Österreich durchläuft.",
+  "primary_question": "Welche Beglaubigungen braucht eine in Österreich unterschriebene Vollmacht, bevor sie in Dubai anerkannt wird?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "AT"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036",
+   "dpg-056"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1252,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 6,
+  "sources": 10,
+  "order_in_site": 88,
+  "order_in_shelf": 4,
+  "prev": "087",
+  "next": "089"
+ },
+ {
+  "number": "089",
+  "slug": "vollmacht-aus-der-schweiz",
+  "file": "089-vollmacht-aus-der-schweiz.md",
+  "title": "Vollmacht aus der Schweiz: die Kette der Beglaubigung",
+  "description": "Notar, kantonale Beglaubigung, Bundeskanzlei, Botschaft der VAE und Außenministerium in Dubai: welche Schritte eine Vollmacht aus der Schweiz durchlaufen muss.",
+  "primary_question": "Welche Beglaubigungen braucht eine in der Schweiz unterschriebene Vollmacht, bevor sie in Dubai anerkannt wird?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036",
+   "dpg-056"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1298,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 6,
+  "sources": 11,
+  "order_in_site": 89,
+  "order_in_shelf": 5,
+  "prev": "088",
+  "next": "090"
+ },
+ {
+  "number": "090",
+  "slug": "warum-eine-apostille-nicht-reicht",
+  "file": "090-warum-eine-apostille-nicht-reicht.md",
+  "title": "Warum eine Apostille für die VAE nicht reicht",
+  "description": "Die VAE sind dem Haager Apostille-Übereinkommen nicht beigetreten. Was das für Ihre Dokumente heißt und warum die Legalisation nötig ist, Stand 12/2026.",
+  "primary_question": "Warum genügt eine Apostille nicht für Dokumente, die Sie in Dubai vorlegen, und was tritt an ihre Stelle?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1223,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 11,
+  "order_in_site": 90,
+  "order_in_shelf": 6,
+  "prev": "089",
+  "next": "091"
+ },
+ {
+  "number": "091",
+  "slug": "rechtsuebersetzung-ins-arabische",
+  "file": "091-rechtsuebersetzung-ins-arabische.md",
+  "title": "Rechtsübersetzung ins Arabische: wann und durch wen",
+  "description": "Welche Dokumente in Dubai eine beglaubigte arabische Übersetzung brauchen, wer sie anfertigen darf, wann sie in der Kette kommt und was sie kostet.",
+  "primary_question": "Welche Ihrer Dokumente müssen für Dubai ins Arabische übersetzt werden, und wer darf diese Übersetzung anfertigen?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-037"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1591,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 10,
+  "order_in_site": 91,
+  "order_in_shelf": 7,
+  "prev": "090",
+  "next": "092"
+ },
+ {
+  "number": "092",
+  "slug": "vollmacht-in-dubai-unterschreiben",
+  "file": "092-vollmacht-in-dubai-unterschreiben.md",
+  "title": "Die Vollmacht in Dubai statt zu Hause unterschreiben",
+  "description": "Beim Notar in Dubai oder digital über das Justizministerium der VAE: wann die Vollmacht vor Ort einfacher ist als die Kette der Beglaubigung zu Hause.",
+  "primary_question": "Wann ist es einfacher, die Vollmacht in Dubai oder über den digitalen Dienst des Justizministeriums zu erteilen statt in Ihrer Heimat?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   6,
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-038",
+   "hub-051"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1480,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 6,
+  "sources": 11,
+  "order_in_site": 92,
+  "order_in_shelf": 8,
+  "prev": "091",
+  "next": "093"
+ },
+ {
+  "number": "093",
+  "slug": "vollmacht-widerrufen",
+  "file": "093-vollmacht-widerrufen.md",
+  "title": "Eine Vollmacht widerrufen",
+  "description": "Wie Sie eine Vollmacht für Dubai widerrufen, wen Sie informieren müssen, wie der Widerruf amtlich wirksam wird und wie Sie Vollmachten von Anfang an begrenzen.",
+  "primary_question": "Wie widerrufen Sie eine Vollmacht, die Sie für Ihre Immobilie in Dubai erteilt haben, so dass sie dort nicht mehr verwendet werden kann?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "honest-030",
+   "investor-043"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1617,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 6,
+  "sources": 8,
+  "order_in_site": 93,
+  "order_in_shelf": 9,
+  "prev": "092",
+  "next": "094"
+ },
+ {
+  "number": "094",
+  "slug": "kauf-ueber-gmbh-oder-ag-unterlagen",
+  "file": "094-kauf-ueber-gmbh-oder-ag-unterlagen.md",
+  "title": "Kauf über eine GmbH oder AG: die Unterlagen",
+  "description": "Gesellschafterbeschluss, Satzung, Vollmacht des Geschäftsführers: welche Unterlagen das Trustee-Büro bei einem Kauf über eine GmbH oder AG aus DACH verlangt.",
+  "primary_question": "Welche Unterlagen verlangt das Trustee-Büro, wenn Sie über eine GmbH oder AG aus Ihrer Heimat in Dubai kaufen?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-040",
+   "dpg-062"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1613,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 12,
+  "order_in_site": 94,
+  "order_in_shelf": 10,
+  "prev": "093",
+  "next": "095"
+ },
+ {
+  "number": "095",
+  "slug": "handelsregisterauszug-legalisieren",
+  "file": "095-handelsregisterauszug-legalisieren.md",
+  "title": "Handelsregisterauszug und Firmenpapiere legalisieren",
+  "description": "Wie Sie einen Auszug aus dem Handelsregister oder Firmenbuch und weitere Firmenpapiere aus DE, AT oder CH für Dubai beglaubigen und übersetzen lassen.",
+  "primary_question": "Wie bekommen Sie einen Handelsregisterauszug oder Firmenbuchauszug aus Ihrer Heimat in einer Form, die Dubai anerkennt?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-040"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1612,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 20,
+  "order_in_site": 95,
+  "order_in_shelf": 11,
+  "prev": "094",
+  "next": "096"
+ },
+ {
+  "number": "096",
+  "slug": "warum-trustee-bueros-vollmachten-ablehnen",
+  "file": "096-warum-trustee-bueros-vollmachten-ablehnen.md",
+  "title": "Warum Trustee-Büros eine Vollmacht ablehnen",
+  "description": "Fehlende Legalisation, abgelaufene Gültigkeit, unklare Befugnisse, falsche Übersetzung: warum eine Vollmacht am Übertragungstag scheitern kann.",
+  "primary_question": "Aus welchen Gründen weisen Trustee-Büros in Dubai eine Vollmacht zurück, und wie vermeiden Sie das?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8,
+   10
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036",
+   "dpg-165"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1248,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 12,
+  "order_in_site": 96,
+  "order_in_shelf": 12,
+  "prev": "095",
+  "next": "097"
+ },
+ {
+  "number": "097",
+  "slug": "kosten-und-dauer-der-legalisation",
+  "file": "097-kosten-und-dauer-der-legalisation.md",
+  "title": "Kosten und Dauer der Legalisation",
+  "description": "Was Notar, Beglaubigung, Botschaft, Außenministerium und Übersetzung kosten und wie viele Wochen die Kette aus DE, AT und CH dauert, mit Datum.",
+  "primary_question": "Wie viel kostet die Legalisation einer Vollmacht für Dubai insgesamt, und wie viel Zeit sollten Sie dafür einplanen?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   1,
+   2,
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1400,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 18,
+  "order_in_site": 97,
+  "order_in_shelf": 13,
+  "prev": "096",
+  "next": "098"
+ },
+ {
+  "number": "098",
+  "slug": "checkliste-vollmacht-je-land",
+  "file": "098-checkliste-vollmacht-je-land.md",
+  "title": "Checkliste Vollmacht: Deutschland, Österreich, Schweiz",
+  "description": "Eine Checkliste zum Abhaken für jedes Land: Entwurf, Notartermin, Beglaubigungen, Botschaft, Versand, Übersetzung und Vorlage beim Trustee-Büro in Dubai.",
+  "primary_question": "Welche Schritte haken Sie in Ihrem Land der Reihe nach ab, bevor Ihre Vollmacht beim Trustee-Büro in Dubai vorliegt?",
+  "shelf": 7,
+  "shelf_name": "Notar, Vollmacht und Beglaubigung",
+  "stage": [
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "buyer-036",
+   "buyer-043"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1136,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 16,
+  "order_in_site": 98,
+  "order_in_shelf": 14,
+  "prev": "097",
+  "next": null
+ },
+ {
+  "number": "099",
+  "slug": "das-erste-jahr-als-eigentuemer",
+  "file": "099-das-erste-jahr-als-eigentuemer.md",
+  "title": "Das erste Jahr als Eigentümer in Dubai",
+  "description": "Nach der Übertragung beginnt die Arbeit: Urkunde prüfen, Strom und Kühlung anmelden, Versicherung, Gemeinschaft, Mängel, Visum und Unterlagen.",
+  "primary_question": "Was müssen Sie als neuer Eigentümer in Dubai im ersten Jahr nach der Übertragung erledigen, und in welcher Reihenfolge?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P5"
+  ],
+  "hub": true,
+  "related": [
+   "hub-053",
+   "hub-052",
+   "handover-001",
+   "handover-035"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 2166,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 18,
+  "sources": 20,
+  "order_in_site": 99,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "100"
+ },
+ {
+  "number": "100",
+  "slug": "eigentumsurkunde-pruefen",
+  "file": "100-eigentumsurkunde-pruefen.md",
+  "title": "Die Eigentumsurkunde prüfen",
+  "description": "Name, Einheit, Fläche, Stellplatz, Hypothekenvermerk: was auf der Eigentumsurkunde stehen muss, wie Sie sie digital prüfen und was bei Fehlern gilt.",
+  "primary_question": "Wie prüfen Sie, ob alle Angaben auf Ihrer Eigentumsurkunde richtig sind, und was tun Sie bei einem Fehler?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   10,
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "handover-032",
+   "dpg-164",
+   "buyer-019"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1378,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 8,
+  "order_in_site": 100,
+  "order_in_shelf": 2,
+  "prev": "099",
+  "next": "101"
+ },
+ {
+  "number": "101",
+  "slug": "dewa-und-fernkaelte-anmelden",
+  "file": "101-dewa-und-fernkaelte-anmelden.md",
+  "title": "DEWA und Fernkälte anmelden",
+  "description": "Strom, Wasser und Kühlung auf Ihren Namen: wie Sie DEWA und die Fernkälte aus der Ferne anmelden, welche Kaution anfällt und wie Sie Rechnungen zahlen.",
+  "primary_question": "Wie melden Sie Strom, Wasser und Fernkälte für Ihre Immobilie in Dubai an, auch wenn Sie nicht vor Ort sind?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-134",
+   "dpg-135",
+   "handover-011",
+   "handover-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1462,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 101,
+  "order_in_shelf": 3,
+  "prev": "100",
+  "next": "102"
+ },
+ {
+  "number": "102",
+  "slug": "eigentuemergemeinschaft-und-servicegebuehren",
+  "file": "102-eigentuemergemeinschaft-und-servicegebuehren.md",
+  "title": "Eigentümergemeinschaft und Servicegebühren",
+  "description": "Wie die Eigentümergemeinschaft in Dubai arbeitet, wie Servicegebühren beschlossen und abgerechnet werden, was bei Rückstand droht und wo Sie Recht finden.",
+  "primary_question": "Wie funktioniert die Eigentümergemeinschaft in Ihrem Gebäude, und welche Rechte haben Sie bei den Servicegebühren?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-144",
+   "handover-016",
+   "handover-015",
+   "handover-033"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1586,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 8,
+  "order_in_site": 102,
+  "order_in_shelf": 4,
+  "prev": "101",
+  "next": "103"
+ },
+ {
+  "number": "103",
+  "slug": "abnahme-und-snagging",
+  "file": "103-abnahme-und-snagging.md",
+  "title": "Abnahme und Snagging bei der Übergabe",
+  "description": "Bei der Übergabe eines Neubaus prüfen Sie jeden Raum auf Mängel. Wie Snagging abläuft, wann ein Gutachter hilft und wie die Mängelliste ankommt.",
+  "primary_question": "Wie führen Sie die Abnahme eines Neubaus in Dubai durch, und wie sorgen Sie dafür, dass der Bauträger die Mängel behebt?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   10,
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "handover-004",
+   "dpg-050",
+   "handover-008",
+   "handover-005"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1604,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 6,
+  "order_in_site": 103,
+  "order_in_shelf": 5,
+  "prev": "102",
+  "next": "104"
+ },
+ {
+  "number": "104",
+  "slug": "maengel-nach-der-uebergabe-durchsetzen",
+  "file": "104-maengel-nach-der-uebergabe-durchsetzen.md",
+  "title": "Mängel nach der Übergabe melden und durchsetzen",
+  "description": "Was Sie tun, wenn nach dem Einzug Mängel auftauchen: dokumentieren, fristgerecht melden, nachfassen und eskalieren, auch wenn Sie selten in Dubai sind.",
+  "primary_question": "Wie melden Sie Mängel, die nach der Übergabe auftreten, und was tun Sie, wenn der Bauträger nicht reagiert?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "handover-021",
+   "handover-034",
+   "handover-030"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1548,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 9,
+  "sources": 6,
+  "order_in_site": 104,
+  "order_in_shelf": 6,
+  "prev": "103",
+  "next": "105"
+ },
+ {
+  "number": "105",
+  "slug": "versicherung-fuer-eigentuemer",
+  "file": "105-versicherung-fuer-eigentuemer.md",
+  "title": "Gebäude- und Hausratversicherung in Dubai",
+  "description": "Was die Gebäudeversicherung der Gemeinschaft abdeckt, was eine eigene Police für Wohnung und Inhalt ergänzt und welche Lücken bei Leerstand bleiben.",
+  "primary_question": "Welche Versicherung brauchen Sie als Eigentümer in Dubai zusätzlich zur Gebäudeversicherung der Gemeinschaft?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-141",
+   "investor-027"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1528,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 6,
+  "order_in_site": 105,
+  "order_in_shelf": 7,
+  "prev": "104",
+  "next": "106"
+ },
+ {
+  "number": "106",
+  "slug": "instandhaltung-aus-der-ferne",
+  "file": "106-instandhaltung-aus-der-ferne.md",
+  "title": "Instandhaltung aus der Ferne organisieren",
+  "description": "Klimaanlage warten, Leitungen spülen, Feuchtigkeit vermeiden: wie Sie die Pflege einer Wohnung in Dubai organisieren, die monatelang leer steht.",
+  "primary_question": "Wie halten Sie eine Wohnung in Dubai in Schuss, die Sie nur wenige Wochen im Jahr selbst nutzen?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "handover-020",
+   "investor-008",
+   "dpg-150"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1275,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 106,
+  "order_in_shelf": 8,
+  "prev": "105",
+  "next": "107"
+ },
+ {
+  "number": "107",
+  "slug": "golden-visa-durch-immobilie",
+  "file": "107-golden-visa-durch-immobilie.md",
+  "title": "Golden Visa durch eine Immobilie: Regeln und Unterlagen",
+  "description": "Welcher Immobilienwert für das Golden Visa nötig ist, wie Hypothek und Off-Plan zählen und welche Unterlagen Sie einreichen, nach amtlichen Quellen.",
+  "primary_question": "Unter welchen Bedingungen erhalten Sie über Ihre Immobilie in Dubai ein Golden Visa, und welche Unterlagen brauchen Sie dafür?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-058",
+   "investor-041",
+   "dpg-060",
+   "investor-010"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1623,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 6,
+  "order_in_site": 107,
+  "order_in_shelf": 9,
+  "prev": "106",
+  "next": "108"
+ },
+ {
+  "number": "108",
+  "slug": "aufenthalt-und-emirates-id-als-eigentuemer",
+  "file": "108-aufenthalt-und-emirates-id-als-eigentuemer.md",
+  "title": "Aufenthalt und Emirates ID als Eigentümer",
+  "description": "Welche weiteren Aufenthaltsrechte Eigentum in Dubai bietet, wie Sie zur Emirates ID kommen und was ein Visum für Ihren Wohnsitz zu Hause bedeutet.",
+  "primary_question": "Welche Aufenthaltsrechte unterhalb des Golden Visa bringt Ihnen Eigentum in Dubai, und wie kommen Sie zur Emirates ID?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-059",
+   "investor-010",
+   "offplan-017"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1388,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 7,
+  "sources": 13,
+  "order_in_site": 108,
+  "order_in_shelf": 10,
+  "prev": "107",
+  "next": "109"
+ },
+ {
+  "number": "109",
+  "slug": "unterlagen-fuer-den-spaeteren-verkauf",
+  "file": "109-unterlagen-fuer-den-spaeteren-verkauf.md",
+  "title": "Für den späteren Verkauf: welche Papiere Sie behalten",
+  "description": "Eigentumsurkunde, Zahlungsbelege, Verträge, Rechnungen für Umbauten, Steuerbelege: welche Unterlagen Sie ab heute für einen späteren Verkauf aufbewahren.",
+  "primary_question": "Welche Unterlagen sollten Sie schon jetzt aufbewahren, damit ein späterer Verkauf Ihrer Immobilie reibungslos verläuft?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-044",
+   "offplan-028",
+   "buyer-043"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1268,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 10,
+  "sources": 12,
+  "order_in_site": 109,
+  "order_in_shelf": 11,
+  "prev": "108",
+  "next": "110"
+ },
+ {
+  "number": "110",
+  "slug": "jahreskalender-fuer-eigentuemer",
+  "file": "110-jahreskalender-fuer-eigentuemer.md",
+  "title": "Der Jahreskalender für Eigentümer",
+  "description": "Servicegebühren, Versicherung, Wartung der Klimaanlage, Ejari, Visum und Steuererklärung zu Hause: alle jährlichen Termine eines Eigentümers in Dubai.",
+  "primary_question": "Welche Termine und Fristen fallen für Sie als Eigentümer einer Immobilie in Dubai jedes Jahr an?",
+  "shelf": 8,
+  "shelf_name": "Übergabe und Eigentum",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "handover-035",
+   "investor-045"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1306,
+  "word_method": "dmdwords.py (Leerzeichenzählung Textkörper bis ## Quellen, ohne {{AGENT_BOX}})",
+  "links": 8,
+  "sources": 9,
+  "order_in_site": 110,
+  "order_in_shelf": 12,
+  "prev": "109",
+  "next": null
+ },
+ {
+  "number": "111",
+  "slug": "vermieten-aus-der-ferne",
+  "file": "111-vermieten-aus-der-ferne.md",
+  "title": "Eine Wohnung in Dubai von zu Hause aus vermieten",
+  "description": "Langfristig oder als Ferienwohnung, selbst oder mit Verwaltung: wie Sie eine Immobilie in Dubai von Deutschland, Österreich oder der Schweiz aus vermieten.",
+  "primary_question": "Wie vermieten Sie Ihre Immobilie in Dubai rechtssicher, während Sie selbst in Deutschland, Österreich oder der Schweiz leben?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": true,
+  "related": [
+   "dpg-077",
+   "investor-006",
+   "hub-020",
+   "investor-005"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1980,
+  "links": 21,
+  "sources": 20,
+  "order_in_site": 111,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "112"
+ },
+ {
+  "number": "112",
+  "slug": "langzeitvermietung-ejari-mietvertrag-schecks",
+  "file": "112-langzeitvermietung-ejari-mietvertrag-schecks.md",
+  "title": "Langzeitvermietung: Ejari, Mietvertrag und Schecks",
+  "description": "Der Ablauf einer langfristigen Vermietung in Dubai: Mietvertrag, Registrierung bei Ejari, Kaution, Mietschecks und was Sie aus dem Ausland brauchen.",
+  "primary_question": "Welche Schritte gehören zu einer langfristigen Vermietung in Dubai, vom Mietvertrag über Ejari bis zu den Mietschecks?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-082",
+   "investor-005",
+   "dpg-014"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1434,
+  "links": 10,
+  "sources": 7,
+  "order_in_site": 112,
+  "order_in_shelf": 2,
+  "prev": "111",
+  "next": "113"
+ },
+ {
+  "number": "113",
+  "slug": "ferienwohnung-genehmigung-det",
+  "file": "113-ferienwohnung-genehmigung-det.md",
+  "title": "Ferienwohnung: die Genehmigung beim DET",
+  "description": "Wer in Dubai an Feriengäste vermietet, braucht eine Genehmigung des DET. Wie Sie die Wohnung registrieren, was das kostet und welche Regeln gelten.",
+  "primary_question": "Welche Genehmigung brauchen Sie, um Ihre Wohnung in Dubai an Feriengäste zu vermieten, und wie bekommen Sie sie?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-079",
+   "investor-006",
+   "dpg-078"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1586,
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 113,
+  "order_in_shelf": 3,
+  "prev": "112",
+  "next": "114"
+ },
+ {
+  "number": "114",
+  "slug": "verwaltungsvertrag-pruefen",
+  "file": "114-verwaltungsvertrag-pruefen.md",
+  "title": "Der Verwaltungsvertrag: Leistungen und Kosten",
+  "description": "Was eine Hausverwaltung in Dubai übernimmt, wie sie bezahlt wird, welche Vollmachten sie bekommt und was im Vertrag zu Kündigung und Abrechnung steht.",
+  "primary_question": "Was sollte in einem Vertrag mit einer Hausverwaltung in Dubai über Leistungen, Kosten und Kündigung geregelt sein?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-087",
+   "investor-007"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1385,
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 114,
+  "order_in_shelf": 4,
+  "prev": "113",
+  "next": "115"
+ },
+ {
+  "number": "115",
+  "slug": "mieterhoehung-und-mietindex",
+  "file": "115-mieterhoehung-und-mietindex.md",
+  "title": "Mieterhöhung und Mietindex",
+  "description": "Wann und um wie viel Sie die Miete in Dubai erhöhen dürfen, wie der Mietindex des DLD das begrenzt und welche Fristen für die Ankündigung einer Erhöhung gelten.",
+  "primary_question": "Um wie viel dürfen Sie die Miete Ihrer Wohnung in Dubai erhöhen, und welche Frist müssen Sie dafür einhalten?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-084",
+   "dpg-080",
+   "dpg-021"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1297,
+  "links": 7,
+  "sources": 9,
+  "order_in_site": 115,
+  "order_in_shelf": 5,
+  "prev": "114",
+  "next": "116"
+ },
+ {
+  "number": "116",
+  "slug": "streit-mit-mietern-rental-dispute-center",
+  "file": "116-streit-mit-mietern-rental-dispute-center.md",
+  "title": "Streit mit Mietern: das Rental Dispute Center",
+  "description": "Ausbleibende Miete, geplatzte Schecks, Schäden: wie Sie als Vermieter im Ausland einen Fall beim Rental Dispute Center einreichen und wer Sie vertritt.",
+  "primary_question": "Wie gehen Sie als Vermieter im Ausland vor, wenn es mit Ihrem Mieter in Dubai zum Streit kommt?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-024",
+   "investor-023",
+   "dpg-086"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1553,
+  "links": 9,
+  "sources": 8,
+  "order_in_site": 116,
+  "order_in_shelf": 6,
+  "prev": "115",
+  "next": "117"
+ },
+ {
+  "number": "117",
+  "slug": "mieteinnahmen-aus-der-ferne-verwalten",
+  "file": "117-mieteinnahmen-aus-der-ferne-verwalten.md",
+  "title": "Mieteinnahmen aus der Ferne verwalten",
+  "description": "Mietschecks einlösen, Daueraufträge, Zahlungen an Verwaltung und Gemeinschaft: wie Sie Geldflüsse einer Mietwohnung in Dubai von Europa aus im Griff behalten.",
+  "primary_question": "Wie organisieren Sie Mieteinnahmen und laufende Zahlungen Ihrer Mietwohnung in Dubai, wenn Sie selbst in Europa leben?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-004"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1385,
+  "links": 10,
+  "sources": 9,
+  "order_in_site": 117,
+  "order_in_shelf": 7,
+  "prev": "116",
+  "next": "118"
+ },
+ {
+  "number": "118",
+  "slug": "bankkonto-in-den-vae",
+  "file": "118-bankkonto-in-den-vae.md",
+  "title": "Ein Bankkonto in den VAE: Ihre Möglichkeiten",
+  "description": "Ob Sie als Eigentümer ohne Wohnsitz ein Konto in den VAE eröffnen können, welche Unterlagen Banken verlangen und wann ein Konto zu Hause ausreicht.",
+  "primary_question": "Brauchen Sie als Eigentümer ohne Wohnsitz in den VAE ein Bankkonto dort, und wie eröffnen Sie es?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   9,
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-061",
+   "investor-004"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1390,
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 118,
+  "order_in_shelf": 8,
+  "prev": "117",
+  "next": "119"
+ },
+ {
+  "number": "119",
+  "slug": "belege-fuer-das-finanzamt-sammeln",
+  "file": "119-belege-fuer-das-finanzamt-sammeln.md",
+  "title": "Belege für das Finanzamt zu Hause sammeln",
+  "description": "Mietverträge, Zahlungseingänge, Kosten, Wechselkurse: welche Belege Sie über Ihre Vermietung in Dubai jedes Jahr für die Steuererklärung sammeln.",
+  "primary_question": "Welche Belege über Ihre Vermietung in Dubai sollten Sie jedes Jahr sammeln, damit Ihre Steuererklärung zu Hause vollständig ist?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-028"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1293,
+  "links": 10,
+  "sources": 9,
+  "order_in_site": 119,
+  "order_in_shelf": 9,
+  "prev": "118",
+  "next": "120"
+ },
+ {
+  "number": "120",
+  "slug": "leerstand-reparaturen-versicherung-vermieter",
+  "file": "120-leerstand-reparaturen-versicherung-vermieter.md",
+  "title": "Leerstand, Reparaturen und Versicherung als Vermieter",
+  "description": "Wer in Dubai welche Reparatur zahlt, wie Sie Zeiten ohne Mieter überbrücken und welche Versicherung Ihr Risiko als Vermieter im Ausland abdeckt, ohne Lücken.",
+  "primary_question": "Wie gehen Sie als Vermieter mit Zeiten ohne Mieter, Reparaturen und dem Versicherungsschutz Ihrer Mietwohnung in Dubai um?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-027",
+   "dpg-083"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1385,
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 120,
+  "order_in_shelf": 10,
+  "prev": "119",
+  "next": "121"
+ },
+ {
+  "number": "121",
+  "slug": "mietverhaeltnis-rechtmaessig-beenden",
+  "file": "121-mietverhaeltnis-rechtmaessig-beenden.md",
+  "title": "Ein Mietverhältnis rechtmäßig beenden",
+  "description": "Eigenbedarf, Verkauf, Renovierung: aus welchen Gründen Sie einem Mieter in Dubai kündigen dürfen, welche Frist gilt und wie Sie förmlich zustellen.",
+  "primary_question": "Unter welchen Voraussetzungen dürfen Sie als Vermieter in Dubai einem Mieter kündigen, und mit welcher Frist?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-085",
+   "dpg-023"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1683,
+  "links": 8,
+  "sources": 7,
+  "order_in_site": 121,
+  "order_in_shelf": 11,
+  "prev": "120",
+  "next": "122"
+ },
+ {
+  "number": "122",
+  "slug": "moebliert-oder-unmoebliert-vermieten",
+  "file": "122-moebliert-oder-unmoebliert-vermieten.md",
+  "title": "Möbliert oder unmöbliert vermieten",
+  "description": "Möblierte Wohnungen ziehen andere Mieter an als leere. Was Ausstattung kostet, wie Sie Abnutzung und Inventar regeln und was zu Ihrem Ziel passt.",
+  "primary_question": "Sollten Sie Ihre Wohnung in Dubai möbliert oder unmöbliert vermieten, und was hängt von dieser Entscheidung ab?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-022",
+   "dpg-017"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1490,
+  "links": 8,
+  "sources": 5,
+  "order_in_site": 122,
+  "order_in_shelf": 12,
+  "prev": "121",
+  "next": "123"
+ },
+ {
+  "number": "123",
+  "slug": "verkaufen-mit-mieter",
+  "file": "123-verkaufen-mit-mieter.md",
+  "title": "Mit Mieter verkaufen: was Sie aus der Ferne beachten",
+  "description": "Eine vermietete Wohnung in Dubai aus dem Ausland verkaufen: was mit dem Mietvertrag geschieht, wie Besichtigungen klappen und welche Fristen gelten.",
+  "primary_question": "Wie verkaufen Sie Ihre vermietete Wohnung in Dubai aus dem Ausland, ohne die Rechte Ihres Mieters zu verletzen?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-068",
+   "investor-019",
+   "hub-016"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1492,
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 123,
+  "order_in_shelf": 13,
+  "prev": "122",
+  "next": "124"
+ },
+ {
+  "number": "124",
+  "slug": "fragen-an-eine-hausverwaltung",
+  "file": "124-fragen-an-eine-hausverwaltung.md",
+  "title": "Fragen an eine Hausverwaltung vor der Auswahl",
+  "description": "Lizenz, Erreichbarkeit, Abrechnung, Notfälle, Erfahrung mit Eigentümern im Ausland: was Sie eine Hausverwaltung in Dubai fragen, bevor Sie sie beauftragen.",
+  "primary_question": "Welche Fragen stellen Sie einer Hausverwaltung in Dubai, um zu entscheiden, ob Sie ihr Ihre Wohnung anvertrauen?",
+  "shelf": 9,
+  "shelf_name": "Vermieten und Verwalten aus der Ferne",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-007",
+   "dpg-087"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1442,
+  "links": 9,
+  "sources": 10,
+  "order_in_site": 124,
+  "order_in_shelf": 14,
+  "prev": "123",
+  "next": null
+ },
+ {
+  "number": "125",
+  "slug": "steuern-erbe-und-recht-zu-hause",
+  "file": "125-steuern-erbe-und-recht-zu-hause.md",
+  "title": "Steuern, Erbe und Recht: was die Heimat wissen will",
+  "description": "Was Deutschland, Österreich und die Schweiz über Ihre Immobilie in Dubai wissen wollen: Miete, Verkauf, Vermögen, Erbe und Wegzug, in allgemeinen Zügen.",
+  "primary_question": "Welche steuerlichen und rechtlichen Folgen hat Ihre Immobilie in Dubai in Deutschland, Österreich oder der Schweiz?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "investor-012",
+   "dpg-065",
+   "investor-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1987,
+  "links": 20,
+  "sources": 17,
+  "order_in_site": 125,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "126"
+ },
+ {
+  "number": "126",
+  "slug": "mieteinnahmen-aus-dubai-steuer-deutschland",
+  "file": "126-mieteinnahmen-aus-dubai-steuer-deutschland.md",
+  "title": "Mieteinnahmen aus Dubai und die Steuer in Deutschland",
+  "description": "Wie Mieteinnahmen aus Dubai in Deutschland allgemein behandelt werden, was Abschreibung und Kosten bedeuten und was Sie Ihren Steuerberater fragen.",
+  "primary_question": "Wie werden Mieteinnahmen aus Ihrer Immobilie in Dubai in Deutschland steuerlich behandelt?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1520,
+  "links": 7,
+  "sources": 9,
+  "order_in_site": 126,
+  "order_in_shelf": 2,
+  "prev": "125",
+  "next": "127"
+ },
+ {
+  "number": "127",
+  "slug": "mieteinnahmen-aus-dubai-steuer-oesterreich",
+  "file": "127-mieteinnahmen-aus-dubai-steuer-oesterreich.md",
+  "title": "Mieteinnahmen aus Dubai und die Steuer in Österreich",
+  "description": "Wie Mieteinnahmen aus Dubai in Österreich allgemein erfasst werden, was bei Kosten und Abschreibung gilt und was Sie Ihren Steuerberater fragen.",
+  "primary_question": "Wie werden Mieteinnahmen aus Ihrer Immobilie in Dubai in Österreich steuerlich erfasst?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "AT"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1244,
+  "links": 7,
+  "sources": 10,
+  "order_in_site": 127,
+  "order_in_shelf": 3,
+  "prev": "126",
+  "next": "128"
+ },
+ {
+  "number": "128",
+  "slug": "mieteinnahmen-aus-dubai-steuer-schweiz",
+  "file": "128-mieteinnahmen-aus-dubai-steuer-schweiz.md",
+  "title": "Mieteinnahmen aus Dubai und die Steuer in der Schweiz",
+  "description": "Wie die Schweiz ausländische Liegenschaften und deren Ertrag allgemein berücksichtigt, was die Satzbestimmung bedeutet und was Sie fragen sollten.",
+  "primary_question": "Wie berücksichtigt die Schweiz Mieteinnahmen aus Ihrer Immobilie in Dubai bei Ihrer Steuer?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1158,
+  "links": 7,
+  "sources": 7,
+  "order_in_site": 128,
+  "order_in_shelf": 4,
+  "prev": "127",
+  "next": "129"
+ },
+ {
+  "number": "129",
+  "slug": "doppelbesteuerungsabkommen-mit-den-vae",
+  "file": "129-doppelbesteuerungsabkommen-mit-den-vae.md",
+  "title": "Doppelbesteuerungsabkommen mit den VAE: der Stand",
+  "description": "Ob zwischen den VAE und Deutschland, Österreich oder der Schweiz ein Doppelbesteuerungsabkommen gilt und was es für Immobilien regelt, mit Datum.",
+  "primary_question": "Gibt es zwischen den VAE und Ihrem Heimatland ein gültiges Doppelbesteuerungsabkommen, und was bedeutet das für Ihre Immobilie?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P3",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012",
+   "dpg-065"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1368,
+  "links": 8,
+  "sources": 15,
+  "order_in_site": 129,
+  "order_in_shelf": 5,
+  "prev": "128",
+  "next": "130"
+ },
+ {
+  "number": "130",
+  "slug": "verkauf-und-gewinn-haltefristen-zu-hause",
+  "file": "130-verkauf-und-gewinn-haltefristen-zu-hause.md",
+  "title": "Verkauf mit Gewinn: Haltefristen zu Hause",
+  "description": "Ob ein Gewinn aus dem Verkauf Ihrer Immobilie in Dubai zu Hause steuerpflichtig ist, welche Haltefristen in DE, AT und CH allgemein gelten und was zählt.",
+  "primary_question": "Müssen Sie einen Gewinn aus dem Verkauf Ihrer Immobilie in Dubai in Ihrer Heimat versteuern, und welche Rolle spielt die Haltedauer?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012",
+   "investor-019"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1499,
+  "links": 7,
+  "sources": 12,
+  "order_in_site": 130,
+  "order_in_shelf": 6,
+  "prev": "129",
+  "next": "131"
+ },
+ {
+  "number": "131",
+  "slug": "vermoegenssteuer-schweiz-auslaendische-liegenschaft",
+  "file": "131-vermoegenssteuer-schweiz-auslaendische-liegenschaft.md",
+  "title": "Vermögenssteuer in der Schweiz und Ihre Dubai-Immobilie",
+  "description": "Wie die Schweiz eine Liegenschaft in Dubai bei der Vermögenssteuer allgemein berücksichtigt, wie der Wert angegeben wird und was das für den Satz heißt.",
+  "primary_question": "Wie wirkt sich Ihre Immobilie in Dubai auf die Vermögenssteuer in Ihrem Schweizer Kanton aus?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1118,
+  "links": 6,
+  "sources": 5,
+  "order_in_site": 131,
+  "order_in_shelf": 7,
+  "prev": "130",
+  "next": "132"
+ },
+ {
+  "number": "132",
+  "slug": "erbrecht-in-dach-und-ihre-dubai-immobilie",
+  "file": "132-erbrecht-in-dach-und-ihre-dubai-immobilie.md",
+  "title": "Erbrecht in DACH und Ihre Immobilie in Dubai",
+  "description": "Welches Erbrecht für Ihre Immobilie in Dubai gilt, wenn Sie aus Deutschland, Österreich oder der Schweiz kommen, und was eine Rechtswahl bewirkt.",
+  "primary_question": "Welches Erbrecht gilt für Ihre Immobilie in Dubai, wenn Sie aus Deutschland, Österreich oder der Schweiz stammen?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-063",
+   "dpg-168",
+   "investor-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1565,
+  "links": 8,
+  "sources": 9,
+  "order_in_site": 132,
+  "order_in_shelf": 8,
+  "prev": "131",
+  "next": "133"
+ },
+ {
+  "number": "133",
+  "slug": "testament-fuer-die-dubai-immobilie",
+  "file": "133-testament-fuer-die-dubai-immobilie.md",
+  "title": "Ein Testament für Ihre Immobilie in Dubai",
+  "description": "Testament beim DIFC, beim Notar in Dubai oder zu Hause: welche Wege es gibt, wie sie zusammenwirken und welche Fragen Sie einem Fachanwalt stellen sollten.",
+  "primary_question": "Welche Möglichkeiten haben Sie, ein Testament für Ihre Immobilie in Dubai zu errichten, und wie passen sie zu einem Testament zu Hause?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-167",
+   "investor-042",
+   "dpg-169"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1471,
+  "links": 7,
+  "sources": 11,
+  "order_in_site": 133,
+  "order_in_shelf": 9,
+  "prev": "132",
+  "next": "134"
+ },
+ {
+  "number": "134",
+  "slug": "erbschaft-und-schenkungssteuer-zu-hause",
+  "file": "134-erbschaft-und-schenkungssteuer-zu-hause.md",
+  "title": "Erbschaft- und Schenkungsteuer zu Hause",
+  "description": "Wie Deutschland, Österreich und die Schweiz eine Immobilie in Dubai bei Erbschaft und Schenkung allgemein behandeln und warum die Unterschiede so groß sind.",
+  "primary_question": "Fällt in Ihrer Heimat Erbschaft- oder Schenkungsteuer an, wenn Ihre Immobilie in Dubai vererbt oder verschenkt wird?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-063",
+   "investor-013"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1196,
+  "links": 6,
+  "sources": 14,
+  "order_in_site": 134,
+  "order_in_shelf": 10,
+  "prev": "133",
+  "next": "135"
+ },
+ {
+  "number": "135",
+  "slug": "wegzug-und-steuerliche-ansaessigkeit",
+  "file": "135-wegzug-und-steuerliche-ansaessigkeit.md",
+  "title": "Wegzug nach Dubai und steuerliche Ansässigkeit",
+  "description": "Was der Wegzug aus Deutschland, Österreich oder der Schweiz steuerlich bedeutet und wann Sie zu Hause weiter steuerpflichtig bleiben, in allgemeinen Zügen.",
+  "primary_question": "Wann gelten Sie nach einem Umzug nach Dubai in Ihrer Heimat nicht mehr als steuerlich ansässig?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "hub-054"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1711,
+  "links": 8,
+  "sources": 14,
+  "order_in_site": 135,
+  "order_in_shelf": 11,
+  "prev": "134",
+  "next": "136"
+ },
+ {
+  "number": "136",
+  "slug": "steuern-in-den-vae-fuer-eigentuemer",
+  "file": "136-steuern-in-den-vae-fuer-eigentuemer.md",
+  "title": "Steuern in den VAE für Eigentümer",
+  "description": "Körperschaftsteuer, Mehrwertsteuer, Gebühren: was in den VAE für private Eigentümer und Vermieter von Ferienwohnungen gilt, laut amtlicher Auskunft.",
+  "primary_question": "Welche Steuern und Abgaben müssen Sie als privater Eigentümer oder Vermieter in den VAE selbst beachten?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "dpg-065",
+   "dpg-160",
+   "dpg-088",
+   "investor-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1369,
+  "links": 8,
+  "sources": 10,
+  "order_in_site": 136,
+  "order_in_shelf": 12,
+  "prev": "135",
+  "next": "137"
+ },
+ {
+  "number": "137",
+  "slug": "kauf-ueber-gesellschaft-steuerfragen",
+  "file": "137-kauf-ueber-gesellschaft-steuerfragen.md",
+  "title": "Kauf über eine Gesellschaft: Steuerfragen zu Hause",
+  "description": "Privat, über eine GmbH aus DACH oder eine Gesellschaft in den VAE: welche steuerlichen Fragen die Wahl zu Hause aufwirft und was Sie vorher klären.",
+  "primary_question": "Welche steuerlichen Fragen in Ihrer Heimat sollten Sie klären, bevor Sie über eine Gesellschaft statt privat in Dubai kaufen?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   8
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P2"
+  ],
+  "hub": false,
+  "related": [
+   "investor-014",
+   "dpg-062"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1277,
+  "links": 8,
+  "sources": 11,
+  "order_in_site": 137,
+  "order_in_shelf": 13,
+  "prev": "136",
+  "next": "138"
+ },
+ {
+  "number": "138",
+  "slug": "meldepflichten-zu-hause",
+  "file": "138-meldepflichten-zu-hause.md",
+  "title": "Meldepflichten zu Hause für Ihre Dubai-Immobilie",
+  "description": "Welche Angaben Steuererklärung und Behörden in Deutschland, Österreich und der Schweiz zu Auslandsvermögen allgemein verlangen, mit Fristen.",
+  "primary_question": "Welche Angaben zu Ihrer Immobilie in Dubai müssen Sie den Behörden in Ihrer Heimat machen?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P5"
+  ],
+  "hub": false,
+  "related": [
+   "investor-012",
+   "investor-028"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1208,
+  "links": 8,
+  "sources": 11,
+  "order_in_site": 138,
+  "order_in_shelf": 14,
+  "prev": "137",
+  "next": "139"
+ },
+ {
+  "number": "139",
+  "slug": "krankenversicherung-beim-umzug-nach-dubai",
+  "file": "139-krankenversicherung-beim-umzug-nach-dubai.md",
+  "title": "Krankenversicherung beim Umzug nach Dubai",
+  "description": "Was mit Ihrer Krankenversicherung in Deutschland, Österreich oder der Schweiz beim Umzug nach Dubai geschieht und welche Pflichtversicherung dort gilt.",
+  "primary_question": "Was passiert mit Ihrer Krankenversicherung zu Hause, wenn Sie nach Dubai ziehen, und welche Versicherung brauchen Sie dort?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   11
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "hub-054"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1222,
+  "links": 7,
+  "sources": 10,
+  "order_in_site": 139,
+  "order_in_shelf": 15,
+  "prev": "138",
+  "next": "140"
+ },
+ {
+  "number": "140",
+  "slug": "rente-und-sozialversicherung-beim-umzug",
+  "file": "140-rente-und-sozialversicherung-beim-umzug.md",
+  "title": "Rente und Sozialversicherung beim Umzug nach Dubai",
+  "description": "Hinweise für den Wegzug: was mit Rentenansprüchen und Sozialversicherung aus DE, AT und CH geschieht und bei welchen Stellen Sie sich vor dem Umzug informieren.",
+  "primary_question": "Was geschieht mit Ihren Rentenansprüchen und Ihrer Sozialversicherung in der Heimat, wenn Sie nach Dubai ziehen?",
+  "shelf": 10,
+  "shelf_name": "Steuern, Erbe und Recht in DACH",
+  "stage": [
+   1,
+   11
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P3"
+  ],
+  "hub": false,
+  "related": [
+   "hub-054"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-18",
+  "words": 1208,
+  "links": 6,
+  "sources": 12,
+  "order_in_site": 140,
+  "order_in_shelf": 16,
+  "prev": "139",
+  "next": null
+ },
+ {
+  "number": "141",
+  "slug": "serioese-makler-erkennen",
+  "file": "141-serioese-makler-erkennen.md",
+  "title": "Seriöse Makler von unseriösen unterscheiden",
+  "description": "Lizenz, Transparenz bei Provision, kein Druck, Geld nur an berechtigte Stellen: woran Sie in Dubai einen seriösen Makler erkennen und wann Sie besser abbrechen.",
+  "primary_question": "Woran erkennen Sie, ob ein Makler in Dubai seriös arbeitet oder ob Sie besser die Finger von ihm lassen?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   3,
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": true,
+  "related": [
+   "honest-001",
+   "honest-025",
+   "hub-002",
+   "dpg-040"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 2070,
+  "links": 16,
+  "sources": 9,
+  "order_in_site": 141,
+  "order_in_shelf": 1,
+  "prev": null,
+  "next": "142"
+ },
+ {
+  "number": "142",
+  "slug": "maklerlizenz-pruefen",
+  "file": "142-maklerlizenz-pruefen.md",
+  "title": "Die Lizenz eines Maklers und Büros prüfen",
+  "description": "Wie Sie mit den amtlichen Werkzeugen von DLD und RERA die Karte eines Maklers und die Zulassung seines Büros prüfen, und was die Nummern auf der Karte bedeuten.",
+  "primary_question": "Wie prüfen Sie, ob ein Makler und sein Büro in Dubai gültig zugelassen sind?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   3,
+   5
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-002",
+   "dpg-040"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1648,
+  "links": 9,
+  "sources": 11,
+  "order_in_site": 142,
+  "order_in_shelf": 2,
+  "prev": "141",
+  "next": "143"
+ },
+ {
+  "number": "143",
+  "slug": "warnsignale-in-inseraten",
+  "file": "143-warnsignale-in-inseraten.md",
+  "title": "Warnsignale in Inseraten und Anzeigen",
+  "description": "Preise weit unter dem Markt, fehlende Genehmigung, Zahlung vor der Besichtigung: die Warnsignale in Inseraten und Anzeigen, die Sie stutzig machen sollten.",
+  "primary_question": "Welche Merkmale eines Inserats oder einer Anzeige deuten darauf hin, dass mit dem Angebot etwas nicht stimmt?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   3
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P4",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-003",
+   "honest-004"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1407,
+  "links": 8,
+  "sources": 8,
+  "order_in_site": 143,
+  "order_in_shelf": 3,
+  "prev": "142",
+  "next": "144"
+ },
+ {
+  "number": "144",
+  "slug": "betrug-bei-anzahlung-und-zahlung",
+  "file": "144-betrug-bei-anzahlung-und-zahlung.md",
+  "title": "Betrug bei Anzahlung und Zahlung",
+  "description": "Reservierungsgebühren vor der Besichtigung, geänderte Kontodaten per E-Mail, Schecks an Privatpersonen: die üblichen Maschen und wie Sie sich davor schützen.",
+  "primary_question": "Mit welchen Maschen werden Käufer in Dubai um Anzahlungen gebracht, und wie schützen Sie sich davor?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   7,
+   8
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-005",
+   "honest-006"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1587,
+  "links": 9,
+  "sources": 10,
+  "order_in_site": 144,
+  "order_in_shelf": 4,
+  "prev": "143",
+  "next": "145"
+ },
+ {
+  "number": "145",
+  "slug": "wer-geld-annehmen-darf",
+  "file": "145-wer-geld-annehmen-darf.md",
+  "title": "Wer in Dubai Ihr Geld annehmen darf",
+  "description": "Treuhandkonto, Trustee-Büro, Verkäufer per Scheck, Makler nur für die Provision: wer bei einem Kauf in Dubai welches Geld von Ihnen annehmen darf.",
+  "primary_question": "An wen dürfen Sie bei einem Kauf in Dubai welche Zahlung leisten, und wann sollten Sie misstrauisch werden?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   7,
+   8,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-007",
+   "buyer-042"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1543,
+  "links": 10,
+  "sources": 8,
+  "order_in_site": 145,
+  "order_in_shelf": 5,
+  "prev": "144",
+  "next": "146"
+ },
+ {
+  "number": "146",
+  "slug": "druck-nur-noch-heute",
+  "file": "146-druck-nur-noch-heute.md",
+  "title": "Druck mit „nur noch heute“ erkennen und bremsen",
+  "description": "Nur noch eine Einheit, Preis steigt morgen, Rabatt nur heute: wie Verkaufsdruck funktioniert, wie Sie solche Aussagen prüfen und wie Sie höflich Zeit gewinnen.",
+  "primary_question": "Wie reagieren Sie, wenn ein Makler oder Bauträger Sie zu einer schnellen Entscheidung drängen will?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-010",
+   "honest-011"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1698,
+  "links": 10,
+  "sources": 11,
+  "order_in_site": 146,
+  "order_in_shelf": 6,
+  "prev": "145",
+  "next": "147"
+ },
+ {
+  "number": "147",
+  "slug": "eigentum-pruefen-vor-jeder-zahlung",
+  "file": "147-eigentum-pruefen-vor-jeder-zahlung.md",
+  "title": "Gefälschte Urkunden: Eigentum vor jeder Zahlung prüfen",
+  "description": "Gefälschte Eigentumsurkunden und Ausweise gibt es auch in Dubai. Wie Sie amtlich prüfen, dass der Verkäufer der Eigentümer ist, bevor Sie Geld zahlen.",
+  "primary_question": "Wie stellen Sie fest, ob die Person, die Ihnen eine Immobilie verkauft, wirklich deren Eigentümer ist, bevor Sie zahlen?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-013",
+   "honest-027",
+   "dpg-164"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1721,
+  "links": 10,
+  "sources": 11,
+  "order_in_site": 147,
+  "order_in_shelf": 7,
+  "prev": "146",
+  "next": "148"
+ },
+ {
+  "number": "148",
+  "slug": "was-ein-makler-versprechen-darf",
+  "file": "148-was-ein-makler-versprechen-darf.md",
+  "title": "Was ein Makler versprechen darf und was nicht",
+  "description": "Rendite, Wertsteigerung, Visum, feste Mieteinnahmen: welche Aussagen ein Makler in Dubai machen darf und welche Versprechen Sie schriftlich hinterfragen.",
+  "primary_question": "Welche Zusagen darf ein Makler in Dubai Ihnen machen, und welche Aussagen sollten Sie misstrauisch machen?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   3,
+   5,
+   7
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-008"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1656,
+  "links": 10,
+  "sources": 9,
+  "order_in_site": 148,
+  "order_in_shelf": 8,
+  "prev": "147",
+  "next": "149"
+ },
+ {
+  "number": "149",
+  "slug": "wo-sie-sich-beschweren",
+  "file": "149-wo-sie-sich-beschweren.md",
+  "title": "Wo Sie sich beschweren: RERA, Polizei, Heimat",
+  "description": "Beschwerde bei RERA, Anzeige bei der Polizei in Dubai oder zu Hause, Klage vor Gericht: wohin Sie sich wenden, wenn etwas schiefgeht, und was Sie brauchen.",
+  "primary_question": "Wo können Sie sich beschweren oder Anzeige erstatten, wenn bei Ihrem Immobiliengeschäft in Dubai etwas schiefgeht?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "countries": [
+   "DE",
+   "AT",
+   "CH"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-020",
+   "dpg-152",
+   "honest-029"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1376,
+  "links": 7,
+  "sources": 17,
+  "order_in_site": 149,
+  "order_in_shelf": 9,
+  "prev": "148",
+  "next": "150"
+ },
+ {
+  "number": "150",
+  "slug": "fragen-vor-jeder-unterschrift",
+  "file": "150-fragen-vor-jeder-unterschrift.md",
+  "title": "Fragen vor jeder Unterschrift",
+  "description": "Wer ist mein Gegenüber, was unterschreibe ich, was zahle ich, wie komme ich wieder heraus: kurze Fragen vor jedem Formular und jeder Zahlung in Dubai.",
+  "primary_question": "Welche Fragen stellen Sie sich, bevor Sie in Dubai irgendein Formular unterschreiben oder eine Zahlung leisten?",
+  "shelf": 11,
+  "shelf_name": "Seriös und sicher",
+  "stage": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "countries": [
+   "all"
+  ],
+  "personas": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6"
+  ],
+  "hub": false,
+  "related": [
+   "honest-024",
+   "buyer-032"
+  ],
+  "status": "verified",
+  "last_checked": "2026-12-19",
+  "words": 1401,
+  "links": 10,
+  "sources": 6,
+  "order_in_site": 150,
+  "order_in_shelf": 10,
+  "prev": "149",
+  "next": null
+ }
+]
